@@ -1,0 +1,2523 @@
+﻿data,setor,convenio,valor
+2026-01-01,Ambulatório,Unimed,147.98
+2026-01-01,Emergência,Bradesco Saúde,453.82
+2026-01-01,Emergência,Unimed,553.77
+2026-01-01,Internação,Amil,884.46
+2026-01-01,Internação,Particular,1031.9
+2026-01-01,Pronto Atendimento,Amil,1272.25
+2026-01-01,Pronto Atendimento,Bradesco Saúde,363.47
+2026-01-01,Pronto Atendimento,Particular,1465.85
+2026-01-01,Pronto Atendimento,SulAmérica,608.45
+2026-01-01,Pronto Atendimento,Unimed,500.64
+2026-01-02,Ambulatório,Amil,138.48
+2026-01-02,Ambulatório,Particular,433.57
+2026-01-02,Ambulatório,Unimed,264.23
+2026-01-02,Emergência,Amil,511.44
+2026-01-02,Emergência,Bradesco Saúde,2465.49
+2026-01-02,Emergência,Unimed,202.03
+2026-01-02,Internação,Amil,398.79
+2026-01-02,Internação,Bradesco Saúde,676.5
+2026-01-02,Internação,Particular,758.15
+2026-01-02,Internação,Unimed,503.43
+2026-01-02,Pronto Atendimento,Bradesco Saúde,71.0
+2026-01-02,Pronto Atendimento,Particular,1391.11
+2026-01-02,Pronto Atendimento,SulAmérica,262.79
+2026-01-02,Pronto Atendimento,Unimed,1026.85
+2026-01-03,Ambulatório,Amil,975.11
+2026-01-03,Ambulatório,Bradesco Saúde,348.83
+2026-01-03,Ambulatório,Unimed,330.71
+2026-01-03,Emergência,Bradesco Saúde,483.48
+2026-01-03,Emergência,Unimed,858.48
+2026-01-03,Internação,Bradesco Saúde,720.83
+2026-01-03,Internação,Unimed,149.28
+2026-01-03,Pronto Atendimento,Amil,1054.89
+2026-01-03,Pronto Atendimento,Bradesco Saúde,419.09
+2026-01-03,Pronto Atendimento,Particular,1468.88
+2026-01-03,Pronto Atendimento,SulAmérica,631.91
+2026-01-03,Pronto Atendimento,Unimed,1388.69
+2026-01-04,Ambulatório,Bradesco Saúde,956.59
+2026-01-04,Ambulatório,Unimed,407.63
+2026-01-04,Emergência,Amil,204.05
+2026-01-04,Emergência,Bradesco Saúde,721.75
+2026-01-04,Emergência,Unimed,360.8
+2026-01-04,Internação,Amil,361.24
+2026-01-04,Internação,Bradesco Saúde,212.07
+2026-01-04,Internação,Particular,578.55
+2026-01-04,Internação,SulAmérica,429.13
+2026-01-04,Internação,Unimed,1055.67
+2026-01-04,Pronto Atendimento,Amil,1437.14
+2026-01-04,Pronto Atendimento,Bradesco Saúde,560.54
+2026-01-04,Pronto Atendimento,Particular,928.37
+2026-01-04,Pronto Atendimento,SulAmérica,149.01
+2026-01-04,Pronto Atendimento,Unimed,968.77
+2026-01-05,Ambulatório,Amil,155.44
+2026-01-05,Ambulatório,Bradesco Saúde,296.86
+2026-01-05,Ambulatório,Particular,423.94
+2026-01-05,Emergência,Amil,1670.13
+2026-01-05,Emergência,Bradesco Saúde,617.57
+2026-01-05,Emergência,Particular,163.84
+2026-01-05,Emergência,Unimed,561.99
+2026-01-05,Internação,Particular,320.17
+2026-01-05,Pronto Atendimento,Amil,863.63
+2026-01-05,Pronto Atendimento,Bradesco Saúde,531.61
+2026-01-05,Pronto Atendimento,Particular,584.44
+2026-01-05,Pronto Atendimento,SulAmérica,1029.34
+2026-01-05,Pronto Atendimento,Unimed,4754.79
+2026-01-06,Ambulatório,Amil,418.99
+2026-01-06,Emergência,Bradesco Saúde,503.71
+2026-01-06,Emergência,Particular,430.75
+2026-01-06,Internação,Particular,154.9
+2026-01-06,Internação,SulAmérica,180.93
+2026-01-06,Internação,Unimed,1691.94
+2026-01-06,Pronto Atendimento,Amil,237.65
+2026-01-06,Pronto Atendimento,Bradesco Saúde,401.09
+2026-01-06,Pronto Atendimento,Particular,265.09
+2026-01-06,Pronto Atendimento,SulAmérica,686.67
+2026-01-06,Pronto Atendimento,Unimed,341.65
+2026-01-07,Ambulatório,Amil,484.03
+2026-01-07,Ambulatório,Bradesco Saúde,379.2
+2026-01-07,Ambulatório,Particular,158.52
+2026-01-07,Ambulatório,SulAmérica,874.68
+2026-01-07,Emergência,Bradesco Saúde,688.57
+2026-01-07,Emergência,Particular,143.06
+2026-01-07,Emergência,SulAmérica,128.86
+2026-01-07,Emergência,Unimed,215.08
+2026-01-07,Internação,Amil,707.26
+2026-01-07,Pronto Atendimento,Amil,151.11
+2026-01-07,Pronto Atendimento,Bradesco Saúde,330.1
+2026-01-07,Pronto Atendimento,Particular,285.22
+2026-01-07,Pronto Atendimento,SulAmérica,1250.89
+2026-01-07,Pronto Atendimento,Unimed,1131.15
+2026-01-08,Ambulatório,Bradesco Saúde,227.9
+2026-01-08,Ambulatório,Particular,477.58
+2026-01-08,Ambulatório,Unimed,139.22
+2026-01-08,Emergência,Amil,629.57
+2026-01-08,Emergência,Bradesco Saúde,377.35
+2026-01-08,Emergência,Particular,807.79
+2026-01-08,Emergência,SulAmérica,814.59
+2026-01-08,Emergência,Unimed,723.1
+2026-01-08,Internação,Bradesco Saúde,1669.9
+2026-01-08,Internação,Particular,495.03
+2026-01-08,Internação,SulAmérica,462.45
+2026-01-08,Internação,Unimed,1027.3
+2026-01-08,Pronto Atendimento,Amil,1887.04
+2026-01-08,Pronto Atendimento,Bradesco Saúde,128.8
+2026-01-08,Pronto Atendimento,Particular,467.42
+2026-01-08,Pronto Atendimento,SulAmérica,839.72
+2026-01-08,Pronto Atendimento,Unimed,1436.96
+2026-01-09,Ambulatório,Amil,211.78
+2026-01-09,Ambulatório,Particular,250.33
+2026-01-09,Ambulatório,SulAmérica,249.13
+2026-01-09,Ambulatório,Unimed,357.97
+2026-01-09,Emergência,Amil,1562.42
+2026-01-09,Emergência,Particular,278.84
+2026-01-09,Internação,Amil,211.67
+2026-01-09,Internação,Bradesco Saúde,1039.96
+2026-01-09,Internação,Unimed,608.89
+2026-01-09,Pronto Atendimento,Bradesco Saúde,91.44
+2026-01-09,Pronto Atendimento,Particular,226.51
+2026-01-09,Pronto Atendimento,SulAmérica,269.61
+2026-01-09,Pronto Atendimento,Unimed,1097.13
+2026-01-10,Ambulatório,Amil,831.36
+2026-01-10,Ambulatório,Bradesco Saúde,127.59
+2026-01-10,Ambulatório,SulAmérica,126.17
+2026-01-10,Ambulatório,Unimed,1101.55
+2026-01-10,Emergência,Unimed,791.23
+2026-01-10,Internação,Amil,427.04
+2026-01-10,Internação,Unimed,407.17
+2026-01-10,Pronto Atendimento,Amil,695.36
+2026-01-10,Pronto Atendimento,Bradesco Saúde,275.16
+2026-01-10,Pronto Atendimento,Particular,821.47
+2026-01-10,Pronto Atendimento,SulAmérica,243.86
+2026-01-10,Pronto Atendimento,Unimed,755.45
+2026-01-11,Ambulatório,Bradesco Saúde,513.81
+2026-01-11,Ambulatório,Particular,683.69
+2026-01-11,Ambulatório,SulAmérica,377.11
+2026-01-11,Ambulatório,Unimed,439.74
+2026-01-11,Emergência,Amil,1187.14
+2026-01-11,Emergência,Particular,208.33
+2026-01-11,Emergência,SulAmérica,342.56
+2026-01-11,Emergência,Unimed,516.34
+2026-01-11,Internação,Amil,367.11
+2026-01-11,Internação,Unimed,353.25
+2026-01-11,Pronto Atendimento,Amil,89.16
+2026-01-11,Pronto Atendimento,Particular,203.61
+2026-01-11,Pronto Atendimento,SulAmérica,1342.9
+2026-01-11,Pronto Atendimento,Unimed,189.49
+2026-01-12,Ambulatório,Particular,247.37
+2026-01-12,Ambulatório,Unimed,977.91
+2026-01-12,Emergência,Amil,1449.05
+2026-01-12,Emergência,Bradesco Saúde,1360.86
+2026-01-12,Emergência,SulAmérica,1072.14
+2026-01-12,Emergência,Unimed,1645.15
+2026-01-12,Internação,Amil,582.35
+2026-01-12,Internação,Bradesco Saúde,751.23
+2026-01-12,Internação,Particular,796.96
+2026-01-12,Internação,Unimed,106.22
+2026-01-12,Pronto Atendimento,Amil,1532.99
+2026-01-12,Pronto Atendimento,Bradesco Saúde,720.05
+2026-01-12,Pronto Atendimento,Particular,155.75
+2026-01-12,Pronto Atendimento,SulAmérica,1393.73
+2026-01-12,Pronto Atendimento,Unimed,930.33
+2026-01-13,Ambulatório,Amil,387.14
+2026-01-13,Ambulatório,Bradesco Saúde,550.26
+2026-01-13,Ambulatório,Unimed,1326.93
+2026-01-13,Emergência,Bradesco Saúde,770.64
+2026-01-13,Emergência,Particular,2595.96
+2026-01-13,Emergência,SulAmérica,461.38
+2026-01-13,Internação,SulAmérica,259.5
+2026-01-13,Pronto Atendimento,Amil,190.19
+2026-01-13,Pronto Atendimento,Bradesco Saúde,309.8
+2026-01-13,Pronto Atendimento,Particular,753.7
+2026-01-13,Pronto Atendimento,SulAmérica,182.62
+2026-01-13,Pronto Atendimento,Unimed,764.45
+2026-01-14,Ambulatório,Amil,77.1
+2026-01-14,Ambulatório,Bradesco Saúde,272.52
+2026-01-14,Ambulatório,Particular,139.22
+2026-01-14,Ambulatório,Unimed,448.26
+2026-01-14,Emergência,Bradesco Saúde,822.93
+2026-01-14,Emergência,Particular,202.57
+2026-01-14,Emergência,SulAmérica,259.74
+2026-01-14,Emergência,Unimed,2458.04
+2026-01-14,Internação,Bradesco Saúde,181.26
+2026-01-14,Internação,Particular,396.21
+2026-01-14,Internação,SulAmérica,235.18
+2026-01-14,Pronto Atendimento,Amil,318.11
+2026-01-14,Pronto Atendimento,Bradesco Saúde,658.72
+2026-01-14,Pronto Atendimento,Particular,1032.28
+2026-01-14,Pronto Atendimento,SulAmérica,809.7
+2026-01-14,Pronto Atendimento,Unimed,382.27
+2026-01-15,Ambulatório,Amil,336.83
+2026-01-15,Ambulatório,Particular,188.4
+2026-01-15,Emergência,Amil,335.49
+2026-01-15,Emergência,Bradesco Saúde,191.31
+2026-01-15,Emergência,Particular,1072.03
+2026-01-15,Emergência,Unimed,1112.59
+2026-01-15,Internação,Amil,1919.91
+2026-01-15,Internação,Bradesco Saúde,302.73
+2026-01-15,Internação,SulAmérica,316.74
+2026-01-15,Internação,Unimed,360.3
+2026-01-15,Pronto Atendimento,Amil,690.71
+2026-01-15,Pronto Atendimento,Bradesco Saúde,375.99
+2026-01-15,Pronto Atendimento,Particular,196.83
+2026-01-15,Pronto Atendimento,SulAmérica,546.73
+2026-01-16,Ambulatório,Bradesco Saúde,305.94
+2026-01-16,Ambulatório,Unimed,784.12
+2026-01-16,Emergência,Amil,418.66
+2026-01-16,Emergência,SulAmérica,184.07
+2026-01-16,Emergência,Unimed,471.41
+2026-01-16,Internação,Bradesco Saúde,208.89
+2026-01-16,Internação,Particular,410.24
+2026-01-16,Internação,Unimed,1412.5
+2026-01-16,Pronto Atendimento,Amil,268.14
+2026-01-16,Pronto Atendimento,Bradesco Saúde,454.86
+2026-01-16,Pronto Atendimento,Particular,1296.27
+2026-01-16,Pronto Atendimento,Unimed,378.41
+2026-01-17,Ambulatório,Amil,778.67
+2026-01-17,Ambulatório,Bradesco Saúde,91.44
+2026-01-17,Ambulatório,Particular,100.49
+2026-01-17,Ambulatório,SulAmérica,260.83
+2026-01-17,Ambulatório,Unimed,476.51
+2026-01-17,Emergência,Amil,490.72
+2026-01-17,Emergência,Bradesco Saúde,894.16
+2026-01-17,Emergência,SulAmérica,909.99
+2026-01-17,Emergência,Unimed,112.77
+2026-01-17,Internação,Amil,478.0
+2026-01-17,Internação,Particular,158.15
+2026-01-17,Internação,Unimed,210.34
+2026-01-17,Pronto Atendimento,Amil,129.7
+2026-01-17,Pronto Atendimento,Bradesco Saúde,202.2
+2026-01-17,Pronto Atendimento,Particular,455.03
+2026-01-17,Pronto Atendimento,SulAmérica,834.35
+2026-01-17,Pronto Atendimento,Unimed,1471.49
+2026-01-18,Ambulatório,Amil,410.26
+2026-01-18,Ambulatório,Bradesco Saúde,448.42
+2026-01-18,Ambulatório,Particular,241.74
+2026-01-18,Ambulatório,Unimed,116.42
+2026-01-18,Emergência,Bradesco Saúde,286.75
+2026-01-18,Emergência,Particular,1185.84
+2026-01-18,Emergência,SulAmérica,193.23
+2026-01-18,Internação,Unimed,236.18
+2026-01-18,Pronto Atendimento,Amil,538.72
+2026-01-18,Pronto Atendimento,Bradesco Saúde,640.13
+2026-01-18,Pronto Atendimento,Particular,105.27
+2026-01-18,Pronto Atendimento,Unimed,243.84
+2026-01-19,Ambulatório,Amil,130.13
+2026-01-19,Ambulatório,Unimed,346.18
+2026-01-19,Emergência,Amil,536.06
+2026-01-19,Emergência,Bradesco Saúde,969.15
+2026-01-19,Emergência,SulAmérica,520.29
+2026-01-19,Emergência,Unimed,762.08
+2026-01-19,Internação,Particular,393.94
+2026-01-19,Internação,Unimed,198.48
+2026-01-19,Pronto Atendimento,Amil,310.7
+2026-01-19,Pronto Atendimento,Bradesco Saúde,459.49
+2026-01-19,Pronto Atendimento,Particular,447.66
+2026-01-19,Pronto Atendimento,SulAmérica,482.34
+2026-01-19,Pronto Atendimento,Unimed,2099.74
+2026-01-20,Ambulatório,Amil,146.34
+2026-01-20,Ambulatório,Bradesco Saúde,458.17
+2026-01-20,Ambulatório,Particular,153.98
+2026-01-20,Ambulatório,SulAmérica,70.9
+2026-01-20,Ambulatório,Unimed,134.12
+2026-01-20,Emergência,Amil,673.32
+2026-01-20,Emergência,Bradesco Saúde,170.83
+2026-01-20,Emergência,SulAmérica,490.14
+2026-01-20,Emergência,Unimed,199.88
+2026-01-20,Internação,Unimed,384.24
+2026-01-20,Pronto Atendimento,Bradesco Saúde,1993.92
+2026-01-20,Pronto Atendimento,Particular,211.01
+2026-01-20,Pronto Atendimento,Unimed,1412.5
+2026-01-21,Ambulatório,Bradesco Saúde,735.63
+2026-01-21,Ambulatório,Particular,80.39
+2026-01-21,Emergência,Amil,637.19
+2026-01-21,Emergência,Bradesco Saúde,772.43
+2026-01-21,Emergência,SulAmérica,2271.98
+2026-01-21,Internação,Amil,281.73
+2026-01-21,Internação,SulAmérica,251.13
+2026-01-21,Internação,Unimed,524.23
+2026-01-21,Pronto Atendimento,Amil,637.92
+2026-01-21,Pronto Atendimento,Bradesco Saúde,1061.67
+2026-01-21,Pronto Atendimento,Particular,1551.58
+2026-01-21,Pronto Atendimento,SulAmérica,879.38
+2026-01-21,Pronto Atendimento,Unimed,2445.15
+2026-01-22,Ambulatório,SulAmérica,542.83
+2026-01-22,Ambulatório,Unimed,263.72
+2026-01-22,Emergência,Amil,461.8
+2026-01-22,Emergência,Bradesco Saúde,821.6
+2026-01-22,Emergência,Particular,351.73
+2026-01-22,Emergência,SulAmérica,222.47
+2026-01-22,Internação,Particular,319.03
+2026-01-22,Internação,Unimed,526.34
+2026-01-22,Pronto Atendimento,Amil,250.76
+2026-01-22,Pronto Atendimento,Bradesco Saúde,354.32
+2026-01-22,Pronto Atendimento,Particular,1505.22
+2026-01-22,Pronto Atendimento,SulAmérica,289.93
+2026-01-22,Pronto Atendimento,Unimed,253.19
+2026-01-23,Ambulatório,Amil,196.01
+2026-01-23,Ambulatório,Bradesco Saúde,152.13
+2026-01-23,Ambulatório,Particular,716.99
+2026-01-23,Ambulatório,Unimed,688.33
+2026-01-23,Emergência,Bradesco Saúde,889.03
+2026-01-23,Emergência,SulAmérica,583.1
+2026-01-23,Internação,Bradesco Saúde,251.07
+2026-01-23,Internação,Unimed,508.88
+2026-01-23,Pronto Atendimento,Amil,641.93
+2026-01-23,Pronto Atendimento,Particular,279.42
+2026-01-23,Pronto Atendimento,SulAmérica,230.47
+2026-01-23,Pronto Atendimento,Unimed,395.6
+2026-01-24,Ambulatório,Unimed,784.21
+2026-01-24,Emergência,Unimed,344.51
+2026-01-24,Internação,Amil,1645.41
+2026-01-24,Internação,Particular,425.55
+2026-01-24,Internação,Unimed,633.48
+2026-01-24,Pronto Atendimento,Amil,453.07
+2026-01-24,Pronto Atendimento,Bradesco Saúde,86.22
+2026-01-24,Pronto Atendimento,Particular,326.91
+2026-01-24,Pronto Atendimento,Unimed,1053.2
+2026-01-25,Ambulatório,Amil,226.65
+2026-01-25,Ambulatório,Bradesco Saúde,120.38
+2026-01-25,Ambulatório,Particular,135.57
+2026-01-25,Ambulatório,Unimed,163.08
+2026-01-25,Emergência,Amil,1792.96
+2026-01-25,Emergência,Particular,163.03
+2026-01-25,Emergência,Unimed,353.24
+2026-01-25,Internação,Amil,120.8
+2026-01-25,Internação,Unimed,1054.83
+2026-01-25,Pronto Atendimento,Amil,544.18
+2026-01-25,Pronto Atendimento,Bradesco Saúde,1019.03
+2026-01-25,Pronto Atendimento,Particular,1090.11
+2026-01-25,Pronto Atendimento,SulAmérica,1784.3
+2026-01-25,Pronto Atendimento,Unimed,999.75
+2026-01-26,Ambulatório,Amil,541.13
+2026-01-26,Ambulatório,Bradesco Saúde,143.09
+2026-01-26,Ambulatório,Unimed,388.4
+2026-01-26,Emergência,Amil,551.82
+2026-01-26,Emergência,Bradesco Saúde,1033.31
+2026-01-26,Emergência,Particular,865.14
+2026-01-26,Emergência,SulAmérica,134.51
+2026-01-26,Emergência,Unimed,484.29
+2026-01-26,Internação,Amil,353.15
+2026-01-26,Internação,Particular,276.52
+2026-01-26,Internação,SulAmérica,364.22
+2026-01-26,Internação,Unimed,339.81
+2026-01-26,Pronto Atendimento,Amil,468.89
+2026-01-26,Pronto Atendimento,Bradesco Saúde,481.01
+2026-01-26,Pronto Atendimento,SulAmérica,253.62
+2026-01-26,Pronto Atendimento,Unimed,724.84
+2026-01-27,Ambulatório,Amil,78.28
+2026-01-27,Ambulatório,Bradesco Saúde,607.4
+2026-01-27,Ambulatório,SulAmérica,1427.67
+2026-01-27,Emergência,Amil,232.01
+2026-01-27,Emergência,Bradesco Saúde,356.86
+2026-01-27,Emergência,Particular,222.47
+2026-01-27,Emergência,SulAmérica,665.53
+2026-01-27,Emergência,Unimed,179.46
+2026-01-27,Internação,Bradesco Saúde,1588.07
+2026-01-27,Pronto Atendimento,Amil,1720.65
+2026-01-27,Pronto Atendimento,Bradesco Saúde,149.6
+2026-01-27,Pronto Atendimento,SulAmérica,345.22
+2026-01-27,Pronto Atendimento,Unimed,1299.37
+2026-01-28,Ambulatório,Amil,719.44
+2026-01-28,Ambulatório,Bradesco Saúde,63.46
+2026-01-28,Ambulatório,SulAmérica,345.9
+2026-01-28,Ambulatório,Unimed,118.1
+2026-01-28,Emergência,Amil,359.25
+2026-01-28,Emergência,Bradesco Saúde,488.47
+2026-01-28,Emergência,Particular,818.22
+2026-01-28,Emergência,Unimed,338.46
+2026-01-28,Internação,Amil,254.86
+2026-01-28,Internação,Particular,260.36
+2026-01-28,Internação,SulAmérica,272.97
+2026-01-28,Internação,Unimed,1066.75
+2026-01-28,Pronto Atendimento,Amil,840.81
+2026-01-28,Pronto Atendimento,Bradesco Saúde,431.11
+2026-01-28,Pronto Atendimento,Particular,1093.52
+2026-01-28,Pronto Atendimento,SulAmérica,332.28
+2026-01-28,Pronto Atendimento,Unimed,447.69
+2026-01-29,Ambulatório,Amil,178.28
+2026-01-29,Ambulatório,Bradesco Saúde,124.56
+2026-01-29,Ambulatório,Particular,291.01
+2026-01-29,Ambulatório,Unimed,238.17
+2026-01-29,Emergência,Amil,525.05
+2026-01-29,Emergência,Bradesco Saúde,287.06
+2026-01-29,Emergência,Particular,250.05
+2026-01-29,Emergência,SulAmérica,758.33
+2026-01-29,Internação,Amil,2367.66
+2026-01-29,Internação,Bradesco Saúde,457.0
+2026-01-29,Internação,Unimed,189.4
+2026-01-29,Pronto Atendimento,Amil,741.19
+2026-01-29,Pronto Atendimento,Bradesco Saúde,138.71
+2026-01-29,Pronto Atendimento,Particular,1556.6
+2026-01-29,Pronto Atendimento,SulAmérica,76.3
+2026-01-29,Pronto Atendimento,Unimed,355.78
+2026-01-30,Ambulatório,Bradesco Saúde,182.24
+2026-01-30,Ambulatório,SulAmérica,320.85
+2026-01-30,Ambulatório,Unimed,316.3
+2026-01-30,Emergência,Amil,150.62
+2026-01-30,Emergência,Particular,558.91
+2026-01-30,Emergência,SulAmérica,149.08
+2026-01-30,Emergência,Unimed,306.22
+2026-01-30,Internação,Particular,246.92
+2026-01-30,Internação,SulAmérica,379.02
+2026-01-30,Internação,Unimed,215.97
+2026-01-30,Pronto Atendimento,Amil,259.49
+2026-01-30,Pronto Atendimento,Bradesco Saúde,556.73
+2026-01-30,Pronto Atendimento,Particular,571.98
+2026-01-30,Pronto Atendimento,SulAmérica,138.68
+2026-01-30,Pronto Atendimento,Unimed,622.72
+2026-01-31,Ambulatório,Unimed,66.94
+2026-01-31,Emergência,Amil,261.39
+2026-01-31,Emergência,Bradesco Saúde,432.65
+2026-01-31,Emergência,Particular,240.27
+2026-01-31,Emergência,SulAmérica,331.49
+2026-01-31,Emergência,Unimed,643.34
+2026-01-31,Pronto Atendimento,Amil,631.01
+2026-01-31,Pronto Atendimento,Bradesco Saúde,176.68
+2026-01-31,Pronto Atendimento,Particular,1044.48
+2026-01-31,Pronto Atendimento,SulAmérica,152.34
+2026-01-31,Pronto Atendimento,Unimed,218.56
+2026-02-01,Ambulatório,Bradesco Saúde,243.4
+2026-02-01,Ambulatório,Particular,135.47
+2026-02-01,Ambulatório,SulAmérica,127.82
+2026-02-01,Ambulatório,Unimed,811.91
+2026-02-01,Emergência,Amil,174.14
+2026-02-01,Emergência,Particular,193.05
+2026-02-01,Emergência,SulAmérica,325.23
+2026-02-01,Emergência,Unimed,475.63
+2026-02-01,Internação,Amil,955.1
+2026-02-01,Internação,Bradesco Saúde,166.82
+2026-02-01,Internação,Particular,1870.69
+2026-02-01,Internação,SulAmérica,739.49
+2026-02-01,Pronto Atendimento,Amil,725.45
+2026-02-01,Pronto Atendimento,Bradesco Saúde,622.91
+2026-02-01,Pronto Atendimento,Particular,268.93
+2026-02-01,Pronto Atendimento,SulAmérica,287.38
+2026-02-01,Pronto Atendimento,Unimed,274.75
+2026-02-02,Ambulatório,Amil,1569.26
+2026-02-02,Ambulatório,Particular,159.61
+2026-02-02,Ambulatório,SulAmérica,101.49
+2026-02-02,Ambulatório,Unimed,1040.15
+2026-02-02,Emergência,Amil,202.28
+2026-02-02,Emergência,SulAmérica,1562.35
+2026-02-02,Emergência,Unimed,908.5
+2026-02-02,Internação,Amil,329.14
+2026-02-02,Internação,Unimed,393.75
+2026-02-02,Pronto Atendimento,Amil,551.87
+2026-02-02,Pronto Atendimento,Particular,272.29
+2026-02-02,Pronto Atendimento,SulAmérica,789.38
+2026-02-02,Pronto Atendimento,Unimed,1423.42
+2026-02-03,Ambulatório,Amil,99.33
+2026-02-03,Ambulatório,Particular,125.77
+2026-02-03,Ambulatório,SulAmérica,334.95
+2026-02-03,Ambulatório,Unimed,277.38
+2026-02-03,Emergência,Amil,198.52
+2026-02-03,Emergência,Bradesco Saúde,366.11
+2026-02-03,Emergência,SulAmérica,1143.41
+2026-02-03,Emergência,Unimed,487.26
+2026-02-03,Internação,Particular,359.97
+2026-02-03,Internação,Unimed,299.68
+2026-02-03,Pronto Atendimento,Amil,1227.83
+2026-02-03,Pronto Atendimento,Bradesco Saúde,489.63
+2026-02-03,Pronto Atendimento,SulAmérica,459.68
+2026-02-03,Pronto Atendimento,Unimed,603.05
+2026-02-04,Ambulatório,Bradesco Saúde,393.9
+2026-02-04,Ambulatório,Particular,645.57
+2026-02-04,Ambulatório,Unimed,1094.19
+2026-02-04,Emergência,Amil,867.57
+2026-02-04,Emergência,Bradesco Saúde,286.48
+2026-02-04,Internação,Amil,281.26
+2026-02-04,Internação,Bradesco Saúde,236.42
+2026-02-04,Internação,Unimed,1050.76
+2026-02-04,Pronto Atendimento,Amil,1222.47
+2026-02-04,Pronto Atendimento,Bradesco Saúde,492.51
+2026-02-04,Pronto Atendimento,Particular,608.84
+2026-02-04,Pronto Atendimento,SulAmérica,276.57
+2026-02-04,Pronto Atendimento,Unimed,973.74
+2026-02-05,Ambulatório,Amil,488.34
+2026-02-05,Ambulatório,Bradesco Saúde,559.62
+2026-02-05,Ambulatório,Particular,356.49
+2026-02-05,Ambulatório,Unimed,702.03
+2026-02-05,Emergência,Bradesco Saúde,740.47
+2026-02-05,Emergência,Unimed,285.75
+2026-02-05,Internação,Bradesco Saúde,278.86
+2026-02-05,Internação,Particular,418.34
+2026-02-05,Internação,Unimed,288.04
+2026-02-05,Pronto Atendimento,Amil,248.83
+2026-02-05,Pronto Atendimento,Bradesco Saúde,129.27
+2026-02-05,Pronto Atendimento,Particular,814.26
+2026-02-05,Pronto Atendimento,Unimed,348.46
+2026-02-06,Ambulatório,Amil,237.17
+2026-02-06,Ambulatório,Particular,171.73
+2026-02-06,Emergência,Bradesco Saúde,309.33
+2026-02-06,Emergência,Particular,642.61
+2026-02-06,Emergência,SulAmérica,487.66
+2026-02-06,Internação,Amil,538.56
+2026-02-06,Internação,Particular,796.44
+2026-02-06,Pronto Atendimento,Amil,746.28
+2026-02-06,Pronto Atendimento,Bradesco Saúde,1069.72
+2026-02-06,Pronto Atendimento,Particular,1130.21
+2026-02-06,Pronto Atendimento,SulAmérica,213.63
+2026-02-06,Pronto Atendimento,Unimed,1131.41
+2026-02-07,Ambulatório,Amil,386.47
+2026-02-07,Ambulatório,Bradesco Saúde,180.88
+2026-02-07,Ambulatório,SulAmérica,386.97
+2026-02-07,Ambulatório,Unimed,554.8
+2026-02-07,Emergência,Amil,234.64
+2026-02-07,Emergência,Bradesco Saúde,741.42
+2026-02-07,Emergência,Particular,207.94
+2026-02-07,Emergência,Unimed,630.32
+2026-02-07,Internação,Amil,389.91
+2026-02-07,Internação,Unimed,899.81
+2026-02-07,Pronto Atendimento,Amil,497.42
+2026-02-07,Pronto Atendimento,Bradesco Saúde,768.02
+2026-02-07,Pronto Atendimento,Particular,129.06
+2026-02-07,Pronto Atendimento,SulAmérica,630.16
+2026-02-07,Pronto Atendimento,Unimed,433.04
+2026-02-08,Ambulatório,Amil,83.42
+2026-02-08,Ambulatório,Bradesco Saúde,221.58
+2026-02-08,Ambulatório,SulAmérica,886.48
+2026-02-08,Ambulatório,Unimed,802.5
+2026-02-08,Emergência,Bradesco Saúde,370.87
+2026-02-08,Emergência,Particular,1165.59
+2026-02-08,Emergência,SulAmérica,358.99
+2026-02-08,Emergência,Unimed,580.8
+2026-02-08,Internação,Amil,462.52
+2026-02-08,Internação,Particular,928.71
+2026-02-08,Pronto Atendimento,Amil,388.06
+2026-02-08,Pronto Atendimento,Bradesco Saúde,993.21
+2026-02-08,Pronto Atendimento,Particular,483.53
+2026-02-08,Pronto Atendimento,SulAmérica,1101.44
+2026-02-08,Pronto Atendimento,Unimed,1061.36
+2026-02-09,Ambulatório,Amil,466.48
+2026-02-09,Ambulatório,Bradesco Saúde,124.94
+2026-02-09,Ambulatório,Unimed,120.53
+2026-02-09,Emergência,Amil,166.82
+2026-02-09,Emergência,Bradesco Saúde,636.13
+2026-02-09,Emergência,SulAmérica,108.08
+2026-02-09,Internação,Bradesco Saúde,525.3
+2026-02-09,Internação,SulAmérica,672.92
+2026-02-09,Pronto Atendimento,Amil,735.96
+2026-02-09,Pronto Atendimento,Bradesco Saúde,967.88
+2026-02-09,Pronto Atendimento,Particular,983.19
+2026-02-09,Pronto Atendimento,Unimed,455.8
+2026-02-10,Ambulatório,Amil,112.28
+2026-02-10,Ambulatório,Particular,580.18
+2026-02-10,Emergência,Bradesco Saúde,1075.5
+2026-02-10,Emergência,Particular,171.53
+2026-02-10,Emergência,SulAmérica,453.41
+2026-02-10,Emergência,Unimed,1537.35
+2026-02-10,Internação,Amil,317.04
+2026-02-10,Internação,SulAmérica,433.65
+2026-02-10,Internação,Unimed,807.14
+2026-02-10,Pronto Atendimento,Amil,149.8
+2026-02-10,Pronto Atendimento,Bradesco Saúde,285.41
+2026-02-10,Pronto Atendimento,Particular,918.29
+2026-02-10,Pronto Atendimento,SulAmérica,220.41
+2026-02-10,Pronto Atendimento,Unimed,712.7
+2026-02-11,Ambulatório,Amil,665.33
+2026-02-11,Ambulatório,Bradesco Saúde,108.95
+2026-02-11,Ambulatório,Unimed,147.39
+2026-02-11,Emergência,Amil,171.37
+2026-02-11,Emergência,Bradesco Saúde,251.34
+2026-02-11,Emergência,Unimed,504.49
+2026-02-11,Internação,Amil,374.84
+2026-02-11,Pronto Atendimento,Amil,414.32
+2026-02-11,Pronto Atendimento,Bradesco Saúde,497.62
+2026-02-11,Pronto Atendimento,Particular,93.52
+2026-02-11,Pronto Atendimento,SulAmérica,116.65
+2026-02-11,Pronto Atendimento,Unimed,1005.76
+2026-02-12,Ambulatório,Amil,387.33
+2026-02-12,Ambulatório,Unimed,534.16
+2026-02-12,Emergência,Particular,930.31
+2026-02-12,Emergência,SulAmérica,169.21
+2026-02-12,Emergência,Unimed,823.47
+2026-02-12,Internação,Amil,338.97
+2026-02-12,Internação,Bradesco Saúde,106.64
+2026-02-12,Internação,Unimed,384.22
+2026-02-12,Pronto Atendimento,Amil,149.21
+2026-02-12,Pronto Atendimento,Particular,405.38
+2026-02-12,Pronto Atendimento,SulAmérica,488.4
+2026-02-12,Pronto Atendimento,Unimed,783.68
+2026-02-13,Ambulatório,Amil,1369.87
+2026-02-13,Ambulatório,Bradesco Saúde,98.13
+2026-02-13,Ambulatório,SulAmérica,141.21
+2026-02-13,Emergência,Amil,1503.62
+2026-02-13,Emergência,Bradesco Saúde,139.98
+2026-02-13,Emergência,SulAmérica,195.59
+2026-02-13,Emergência,Unimed,691.17
+2026-02-13,Internação,Particular,172.18
+2026-02-13,Internação,SulAmérica,195.87
+2026-02-13,Internação,Unimed,825.1
+2026-02-13,Pronto Atendimento,SulAmérica,712.01
+2026-02-13,Pronto Atendimento,Unimed,119.75
+2026-02-14,Ambulatório,Amil,242.15
+2026-02-14,Ambulatório,Bradesco Saúde,383.47
+2026-02-14,Ambulatório,Particular,657.18
+2026-02-14,Ambulatório,SulAmérica,644.78
+2026-02-14,Ambulatório,Unimed,146.6
+2026-02-14,Emergência,Bradesco Saúde,289.41
+2026-02-14,Emergência,Particular,377.77
+2026-02-14,Internação,Particular,268.32
+2026-02-14,Pronto Atendimento,Amil,431.66
+2026-02-14,Pronto Atendimento,Bradesco Saúde,386.54
+2026-02-14,Pronto Atendimento,Particular,262.11
+2026-02-14,Pronto Atendimento,SulAmérica,740.55
+2026-02-14,Pronto Atendimento,Unimed,1053.56
+2026-02-15,Ambulatório,Amil,175.68
+2026-02-15,Ambulatório,Bradesco Saúde,314.14
+2026-02-15,Ambulatório,Particular,158.78
+2026-02-15,Ambulatório,SulAmérica,564.28
+2026-02-15,Ambulatório,Unimed,170.79
+2026-02-15,Emergência,Amil,560.42
+2026-02-15,Emergência,Bradesco Saúde,902.62
+2026-02-15,Emergência,SulAmérica,302.83
+2026-02-15,Emergência,Unimed,1200.83
+2026-02-15,Internação,Particular,234.62
+2026-02-15,Internação,SulAmérica,475.84
+2026-02-15,Internação,Unimed,201.69
+2026-02-15,Pronto Atendimento,Amil,258.33
+2026-02-15,Pronto Atendimento,Bradesco Saúde,2125.11
+2026-02-15,Pronto Atendimento,Particular,872.28
+2026-02-15,Pronto Atendimento,Unimed,277.79
+2026-02-16,Ambulatório,Amil,109.45
+2026-02-16,Ambulatório,Bradesco Saúde,730.38
+2026-02-16,Ambulatório,Particular,307.18
+2026-02-16,Ambulatório,Unimed,189.21
+2026-02-16,Emergência,Amil,608.31
+2026-02-16,Emergência,Bradesco Saúde,315.62
+2026-02-16,Emergência,Particular,362.76
+2026-02-16,Emergência,SulAmérica,542.5
+2026-02-16,Emergência,Unimed,2084.96
+2026-02-16,Internação,Amil,532.46
+2026-02-16,Internação,Particular,243.41
+2026-02-16,Internação,SulAmérica,285.7
+2026-02-16,Internação,Unimed,1864.12
+2026-02-16,Pronto Atendimento,Amil,940.6
+2026-02-16,Pronto Atendimento,Bradesco Saúde,1735.4
+2026-02-16,Pronto Atendimento,Particular,816.55
+2026-02-16,Pronto Atendimento,Unimed,2115.36
+2026-02-17,Ambulatório,Amil,202.84
+2026-02-17,Ambulatório,Bradesco Saúde,681.95
+2026-02-17,Ambulatório,SulAmérica,301.55
+2026-02-17,Ambulatório,Unimed,101.15
+2026-02-17,Emergência,Amil,964.05
+2026-02-17,Emergência,Bradesco Saúde,789.98
+2026-02-17,Emergência,SulAmérica,546.66
+2026-02-17,Internação,Amil,1077.64
+2026-02-17,Internação,SulAmérica,226.42
+2026-02-17,Pronto Atendimento,Amil,777.03
+2026-02-17,Pronto Atendimento,Bradesco Saúde,1075.52
+2026-02-17,Pronto Atendimento,Unimed,1667.12
+2026-02-18,Ambulatório,Bradesco Saúde,406.81
+2026-02-18,Ambulatório,Particular,195.31
+2026-02-18,Ambulatório,SulAmérica,1066.3
+2026-02-18,Ambulatório,Unimed,1411.89
+2026-02-18,Emergência,Bradesco Saúde,691.66
+2026-02-18,Emergência,SulAmérica,128.95
+2026-02-18,Emergência,Unimed,359.69
+2026-02-18,Internação,Amil,993.02
+2026-02-18,Internação,Particular,399.69
+2026-02-18,Internação,SulAmérica,371.56
+2026-02-18,Internação,Unimed,237.41
+2026-02-18,Pronto Atendimento,Amil,1469.83
+2026-02-18,Pronto Atendimento,Bradesco Saúde,747.05
+2026-02-18,Pronto Atendimento,Particular,368.92
+2026-02-18,Pronto Atendimento,SulAmérica,508.92
+2026-02-18,Pronto Atendimento,Unimed,1185.17
+2026-02-19,Ambulatório,Amil,181.22
+2026-02-19,Ambulatório,Bradesco Saúde,152.0
+2026-02-19,Ambulatório,Unimed,468.97
+2026-02-19,Emergência,Bradesco Saúde,1536.37
+2026-02-19,Emergência,Particular,1310.39
+2026-02-19,Emergência,Unimed,150.69
+2026-02-19,Internação,Amil,397.23
+2026-02-19,Pronto Atendimento,Amil,141.03
+2026-02-19,Pronto Atendimento,Bradesco Saúde,639.3
+2026-02-19,Pronto Atendimento,SulAmérica,238.42
+2026-02-19,Pronto Atendimento,Unimed,85.12
+2026-02-20,Ambulatório,Bradesco Saúde,1545.74
+2026-02-20,Ambulatório,Particular,331.81
+2026-02-20,Ambulatório,Unimed,861.72
+2026-02-20,Emergência,Amil,891.94
+2026-02-20,Emergência,Bradesco Saúde,483.45
+2026-02-20,Emergência,Particular,1804.51
+2026-02-20,Emergência,Unimed,396.39
+2026-02-20,Internação,Bradesco Saúde,1159.54
+2026-02-20,Internação,Unimed,1692.42
+2026-02-20,Pronto Atendimento,Amil,326.21
+2026-02-20,Pronto Atendimento,Bradesco Saúde,354.82
+2026-02-20,Pronto Atendimento,SulAmérica,477.94
+2026-02-20,Pronto Atendimento,Unimed,1748.33
+2026-02-21,Ambulatório,Amil,261.4
+2026-02-21,Ambulatório,SulAmérica,238.11
+2026-02-21,Ambulatório,Unimed,241.58
+2026-02-21,Emergência,Bradesco Saúde,247.77
+2026-02-21,Emergência,Unimed,474.0
+2026-02-21,Internação,Amil,164.88
+2026-02-21,Internação,Bradesco Saúde,637.84
+2026-02-21,Internação,Particular,175.54
+2026-02-21,Internação,Unimed,181.42
+2026-02-21,Pronto Atendimento,Amil,958.46
+2026-02-21,Pronto Atendimento,Particular,452.04
+2026-02-21,Pronto Atendimento,SulAmérica,830.8
+2026-02-21,Pronto Atendimento,Unimed,352.99
+2026-02-22,Ambulatório,Bradesco Saúde,770.41
+2026-02-22,Ambulatório,Unimed,1304.84
+2026-02-22,Emergência,Bradesco Saúde,537.62
+2026-02-22,Emergência,Unimed,1856.36
+2026-02-22,Internação,Amil,656.88
+2026-02-22,Internação,Bradesco Saúde,260.02
+2026-02-22,Internação,SulAmérica,274.26
+2026-02-22,Internação,Unimed,361.92
+2026-02-22,Pronto Atendimento,Amil,630.26
+2026-02-22,Pronto Atendimento,Bradesco Saúde,373.05
+2026-02-22,Pronto Atendimento,Particular,239.92
+2026-02-22,Pronto Atendimento,SulAmérica,276.95
+2026-02-22,Pronto Atendimento,Unimed,834.3
+2026-02-23,Ambulatório,Particular,591.11
+2026-02-23,Ambulatório,SulAmérica,438.03
+2026-02-23,Ambulatório,Unimed,278.12
+2026-02-23,Emergência,Amil,466.38
+2026-02-23,Emergência,Bradesco Saúde,227.61
+2026-02-23,Emergência,Unimed,928.64
+2026-02-23,Internação,Amil,340.76
+2026-02-23,Internação,Bradesco Saúde,503.52
+2026-02-23,Internação,SulAmérica,386.63
+2026-02-23,Internação,Unimed,1789.06
+2026-02-23,Pronto Atendimento,Amil,858.2
+2026-02-23,Pronto Atendimento,Bradesco Saúde,749.82
+2026-02-23,Pronto Atendimento,Particular,415.92
+2026-02-23,Pronto Atendimento,Unimed,2137.67
+2026-02-24,Ambulatório,Amil,829.94
+2026-02-24,Ambulatório,Bradesco Saúde,389.96
+2026-02-24,Ambulatório,Particular,71.06
+2026-02-24,Emergência,Amil,212.61
+2026-02-24,Emergência,Bradesco Saúde,1595.9
+2026-02-24,Emergência,Particular,307.91
+2026-02-24,Emergência,SulAmérica,199.18
+2026-02-24,Emergência,Unimed,1444.92
+2026-02-24,Internação,Amil,330.92
+2026-02-24,Internação,Bradesco Saúde,603.44
+2026-02-24,Internação,Particular,353.02
+2026-02-24,Pronto Atendimento,Amil,1278.47
+2026-02-24,Pronto Atendimento,Bradesco Saúde,1043.25
+2026-02-24,Pronto Atendimento,Particular,140.34
+2026-02-24,Pronto Atendimento,SulAmérica,421.51
+2026-02-24,Pronto Atendimento,Unimed,759.11
+2026-02-25,Ambulatório,Amil,242.38
+2026-02-25,Ambulatório,Bradesco Saúde,194.44
+2026-02-25,Ambulatório,Particular,109.06
+2026-02-25,Ambulatório,SulAmérica,65.06
+2026-02-25,Ambulatório,Unimed,360.3
+2026-02-25,Emergência,Amil,616.3
+2026-02-25,Emergência,Particular,345.13
+2026-02-25,Emergência,SulAmérica,220.01
+2026-02-25,Emergência,Unimed,251.63
+2026-02-25,Internação,Amil,236.04
+2026-02-25,Internação,Bradesco Saúde,171.98
+2026-02-25,Internação,SulAmérica,223.2
+2026-02-25,Pronto Atendimento,Amil,152.8
+2026-02-25,Pronto Atendimento,SulAmérica,323.76
+2026-02-25,Pronto Atendimento,Unimed,906.35
+2026-02-26,Ambulatório,Amil,238.93
+2026-02-26,Ambulatório,Bradesco Saúde,333.98
+2026-02-26,Ambulatório,Particular,286.27
+2026-02-26,Ambulatório,Unimed,690.69
+2026-02-26,Emergência,Bradesco Saúde,1225.85
+2026-02-26,Emergência,Particular,399.14
+2026-02-26,Emergência,Unimed,716.98
+2026-02-26,Internação,Unimed,272.46
+2026-02-26,Pronto Atendimento,Amil,434.14
+2026-02-26,Pronto Atendimento,Bradesco Saúde,335.57
+2026-02-26,Pronto Atendimento,Particular,663.18
+2026-02-26,Pronto Atendimento,SulAmérica,631.08
+2026-02-26,Pronto Atendimento,Unimed,1706.76
+2026-02-27,Ambulatório,Amil,115.06
+2026-02-27,Ambulatório,Particular,373.13
+2026-02-27,Ambulatório,SulAmérica,465.72
+2026-02-27,Ambulatório,Unimed,241.33
+2026-02-27,Emergência,Amil,201.91
+2026-02-27,Emergência,Bradesco Saúde,958.77
+2026-02-27,Emergência,Particular,1825.58
+2026-02-27,Emergência,Unimed,519.4
+2026-02-27,Internação,Amil,512.0
+2026-02-27,Internação,Particular,201.0
+2026-02-27,Internação,SulAmérica,329.1
+2026-02-27,Pronto Atendimento,Amil,139.46
+2026-02-27,Pronto Atendimento,Bradesco Saúde,574.76
+2026-02-27,Pronto Atendimento,Particular,1256.48
+2026-02-27,Pronto Atendimento,Unimed,1631.43
+2026-02-28,Ambulatório,Amil,200.69
+2026-02-28,Ambulatório,Bradesco Saúde,107.28
+2026-02-28,Ambulatório,Particular,598.95
+2026-02-28,Ambulatório,Unimed,783.6
+2026-02-28,Emergência,Amil,803.42
+2026-02-28,Emergência,Bradesco Saúde,1137.52
+2026-02-28,Emergência,Particular,274.97
+2026-02-28,Emergência,Unimed,1575.71
+2026-02-28,Internação,Bradesco Saúde,2057.4
+2026-02-28,Internação,Particular,357.96
+2026-02-28,Internação,Unimed,400.8
+2026-02-28,Pronto Atendimento,Amil,232.95
+2026-02-28,Pronto Atendimento,Bradesco Saúde,696.85
+2026-02-28,Pronto Atendimento,Particular,476.09
+2026-02-28,Pronto Atendimento,SulAmérica,782.5
+2026-02-28,Pronto Atendimento,Unimed,1747.08
+2026-03-01,Ambulatório,Amil,182.2
+2026-03-01,Ambulatório,Bradesco Saúde,300.77
+2026-03-01,Ambulatório,Particular,1645.25
+2026-03-01,Ambulatório,Unimed,1228.11
+2026-03-01,Emergência,Bradesco Saúde,363.57
+2026-03-01,Emergência,Particular,265.94
+2026-03-01,Emergência,Unimed,247.0
+2026-03-01,Internação,Amil,1328.53
+2026-03-01,Internação,Bradesco Saúde,313.12
+2026-03-01,Internação,SulAmérica,143.97
+2026-03-01,Internação,Unimed,249.52
+2026-03-01,Pronto Atendimento,Bradesco Saúde,416.23
+2026-03-01,Pronto Atendimento,SulAmérica,808.78
+2026-03-01,Pronto Atendimento,Unimed,2207.46
+2026-03-02,Ambulatório,Amil,239.34
+2026-03-02,Ambulatório,Bradesco Saúde,338.0
+2026-03-02,Ambulatório,Particular,198.3
+2026-03-02,Ambulatório,Unimed,1196.46
+2026-03-02,Emergência,Amil,311.1
+2026-03-02,Emergência,Particular,997.33
+2026-03-02,Emergência,SulAmérica,1867.89
+2026-03-02,Emergência,Unimed,314.05
+2026-03-02,Internação,Amil,405.24
+2026-03-02,Internação,SulAmérica,272.77
+2026-03-02,Pronto Atendimento,Amil,338.96
+2026-03-02,Pronto Atendimento,Bradesco Saúde,736.63
+2026-03-02,Pronto Atendimento,Particular,247.84
+2026-03-02,Pronto Atendimento,SulAmérica,122.51
+2026-03-02,Pronto Atendimento,Unimed,743.6
+2026-03-03,Ambulatório,Bradesco Saúde,798.36
+2026-03-03,Ambulatório,Particular,512.43
+2026-03-03,Ambulatório,SulAmérica,247.85
+2026-03-03,Ambulatório,Unimed,934.61
+2026-03-03,Emergência,Amil,338.78
+2026-03-03,Emergência,Bradesco Saúde,2391.48
+2026-03-03,Emergência,Particular,522.59
+2026-03-03,Emergência,SulAmérica,1110.31
+2026-03-03,Emergência,Unimed,355.43
+2026-03-03,Internação,Amil,2086.44
+2026-03-03,Pronto Atendimento,Amil,360.75
+2026-03-03,Pronto Atendimento,Particular,864.82
+2026-03-03,Pronto Atendimento,SulAmérica,706.39
+2026-03-03,Pronto Atendimento,Unimed,1014.47
+2026-03-04,Ambulatório,Amil,75.14
+2026-03-04,Ambulatório,Bradesco Saúde,256.81
+2026-03-04,Ambulatório,Particular,263.0
+2026-03-04,Ambulatório,SulAmérica,193.25
+2026-03-04,Ambulatório,Unimed,448.05
+2026-03-04,Emergência,Amil,640.17
+2026-03-04,Emergência,Bradesco Saúde,185.57
+2026-03-04,Emergência,SulAmérica,328.66
+2026-03-04,Emergência,Unimed,1411.26
+2026-03-04,Internação,Amil,548.64
+2026-03-04,Internação,Unimed,214.84
+2026-03-04,Pronto Atendimento,Amil,387.81
+2026-03-04,Pronto Atendimento,Bradesco Saúde,1545.47
+2026-03-04,Pronto Atendimento,Particular,1158.24
+2026-03-04,Pronto Atendimento,SulAmérica,742.98
+2026-03-04,Pronto Atendimento,Unimed,1402.45
+2026-03-05,Ambulatório,Bradesco Saúde,269.04
+2026-03-05,Ambulatório,Particular,480.94
+2026-03-05,Ambulatório,Unimed,1371.83
+2026-03-05,Emergência,Amil,942.51
+2026-03-05,Emergência,Particular,951.78
+2026-03-05,Emergência,Unimed,193.17
+2026-03-05,Internação,Unimed,954.38
+2026-03-05,Pronto Atendimento,Amil,1574.13
+2026-03-05,Pronto Atendimento,Bradesco Saúde,491.16
+2026-03-05,Pronto Atendimento,SulAmérica,572.4
+2026-03-05,Pronto Atendimento,Unimed,849.95
+2026-03-06,Ambulatório,Amil,614.9
+2026-03-06,Ambulatório,Bradesco Saúde,1117.4
+2026-03-06,Ambulatório,Particular,201.07
+2026-03-06,Ambulatório,SulAmérica,480.49
+2026-03-06,Emergência,Bradesco Saúde,889.08
+2026-03-06,Emergência,Particular,598.25
+2026-03-06,Emergência,Unimed,1224.9
+2026-03-06,Internação,Unimed,345.3
+2026-03-06,Pronto Atendimento,Amil,293.49
+2026-03-06,Pronto Atendimento,Bradesco Saúde,553.36
+2026-03-06,Pronto Atendimento,Particular,1093.15
+2026-03-06,Pronto Atendimento,SulAmérica,110.41
+2026-03-06,Pronto Atendimento,Unimed,395.76
+2026-03-07,Ambulatório,Amil,115.72
+2026-03-07,Ambulatório,Bradesco Saúde,115.5
+2026-03-07,Ambulatório,Particular,188.42
+2026-03-07,Ambulatório,SulAmérica,160.99
+2026-03-07,Ambulatório,Unimed,89.5
+2026-03-07,Emergência,Bradesco Saúde,197.06
+2026-03-07,Emergência,Particular,205.39
+2026-03-07,Emergência,SulAmérica,591.19
+2026-03-07,Emergência,Unimed,1567.39
+2026-03-07,Internação,Bradesco Saúde,342.12
+2026-03-07,Internação,Particular,353.49
+2026-03-07,Pronto Atendimento,Bradesco Saúde,201.77
+2026-03-07,Pronto Atendimento,Particular,285.46
+2026-03-07,Pronto Atendimento,SulAmérica,1222.4
+2026-03-07,Pronto Atendimento,Unimed,520.21
+2026-03-08,Ambulatório,Bradesco Saúde,526.53
+2026-03-08,Ambulatório,Particular,344.93
+2026-03-08,Ambulatório,Unimed,317.53
+2026-03-08,Emergência,Amil,2053.67
+2026-03-08,Emergência,Bradesco Saúde,214.92
+2026-03-08,Emergência,Unimed,781.29
+2026-03-08,Internação,Amil,1497.88
+2026-03-08,Internação,Particular,182.13
+2026-03-08,Pronto Atendimento,Amil,963.74
+2026-03-08,Pronto Atendimento,Bradesco Saúde,2528.83
+2026-03-08,Pronto Atendimento,Particular,139.26
+2026-03-08,Pronto Atendimento,SulAmérica,833.8
+2026-03-09,Ambulatório,Amil,230.24
+2026-03-09,Ambulatório,Bradesco Saúde,510.05
+2026-03-09,Ambulatório,SulAmérica,989.9
+2026-03-09,Ambulatório,Unimed,1030.2
+2026-03-09,Emergência,Amil,159.6
+2026-03-09,Emergência,Particular,436.4
+2026-03-09,Emergência,Unimed,703.55
+2026-03-09,Internação,Bradesco Saúde,260.12
+2026-03-09,Internação,Particular,402.83
+2026-03-09,Internação,SulAmérica,473.9
+2026-03-09,Pronto Atendimento,Amil,420.95
+2026-03-09,Pronto Atendimento,Bradesco Saúde,608.18
+2026-03-09,Pronto Atendimento,Particular,1146.29
+2026-03-09,Pronto Atendimento,SulAmérica,528.11
+2026-03-09,Pronto Atendimento,Unimed,461.67
+2026-03-10,Ambulatório,Bradesco Saúde,877.58
+2026-03-10,Ambulatório,Particular,481.64
+2026-03-10,Ambulatório,SulAmérica,82.26
+2026-03-10,Ambulatório,Unimed,542.81
+2026-03-10,Emergência,Amil,431.09
+2026-03-10,Emergência,Bradesco Saúde,326.95
+2026-03-10,Emergência,Particular,657.53
+2026-03-10,Emergência,Unimed,2536.08
+2026-03-10,Internação,Unimed,201.63
+2026-03-10,Pronto Atendimento,Amil,283.0
+2026-03-10,Pronto Atendimento,Bradesco Saúde,234.34
+2026-03-10,Pronto Atendimento,Particular,121.26
+2026-03-10,Pronto Atendimento,SulAmérica,1654.58
+2026-03-10,Pronto Atendimento,Unimed,736.69
+2026-03-11,Ambulatório,Bradesco Saúde,368.81
+2026-03-11,Ambulatório,SulAmérica,422.6
+2026-03-11,Emergência,Amil,327.62
+2026-03-11,Emergência,Particular,1310.3
+2026-03-11,Emergência,SulAmérica,223.01
+2026-03-11,Emergência,Unimed,1120.96
+2026-03-11,Internação,Amil,183.81
+2026-03-11,Internação,Particular,205.59
+2026-03-11,Pronto Atendimento,Amil,960.74
+2026-03-11,Pronto Atendimento,Bradesco Saúde,1218.32
+2026-03-11,Pronto Atendimento,Particular,489.73
+2026-03-11,Pronto Atendimento,SulAmérica,498.83
+2026-03-11,Pronto Atendimento,Unimed,1860.01
+2026-03-12,Ambulatório,Amil,479.88
+2026-03-12,Ambulatório,Particular,170.42
+2026-03-12,Ambulatório,SulAmérica,210.64
+2026-03-12,Emergência,Bradesco Saúde,200.38
+2026-03-12,Emergência,Particular,130.49
+2026-03-12,Emergência,Unimed,254.26
+2026-03-12,Internação,Amil,512.36
+2026-03-12,Internação,Particular,208.77
+2026-03-12,Pronto Atendimento,Amil,125.74
+2026-03-12,Pronto Atendimento,Bradesco Saúde,100.63
+2026-03-12,Pronto Atendimento,Particular,1048.5
+2026-03-12,Pronto Atendimento,Unimed,814.56
+2026-03-13,Ambulatório,Bradesco Saúde,443.3
+2026-03-13,Ambulatório,Unimed,776.89
+2026-03-13,Emergência,Amil,1089.36
+2026-03-13,Emergência,Bradesco Saúde,2403.56
+2026-03-13,Emergência,Particular,211.72
+2026-03-13,Emergência,SulAmérica,535.69
+2026-03-13,Emergência,Unimed,1135.88
+2026-03-13,Internação,Bradesco Saúde,565.41
+2026-03-13,Internação,SulAmérica,249.93
+2026-03-13,Pronto Atendimento,Amil,517.61
+2026-03-13,Pronto Atendimento,Bradesco Saúde,1167.68
+2026-03-13,Pronto Atendimento,Particular,254.34
+2026-03-13,Pronto Atendimento,SulAmérica,203.59
+2026-03-13,Pronto Atendimento,Unimed,390.06
+2026-03-14,Ambulatório,Bradesco Saúde,358.85
+2026-03-14,Ambulatório,Particular,431.99
+2026-03-14,Ambulatório,SulAmérica,75.88
+2026-03-14,Emergência,Amil,715.72
+2026-03-14,Emergência,Particular,595.92
+2026-03-14,Emergência,SulAmérica,1460.94
+2026-03-14,Emergência,Unimed,580.95
+2026-03-14,Internação,Amil,255.68
+2026-03-14,Internação,Particular,350.36
+2026-03-14,Pronto Atendimento,Bradesco Saúde,121.93
+2026-03-14,Pronto Atendimento,Particular,552.98
+2026-03-14,Pronto Atendimento,SulAmérica,627.31
+2026-03-14,Pronto Atendimento,Unimed,682.5
+2026-03-15,Ambulatório,Bradesco Saúde,747.54
+2026-03-15,Ambulatório,Particular,1689.97
+2026-03-15,Emergência,Amil,345.02
+2026-03-15,Emergência,Bradesco Saúde,300.0
+2026-03-15,Emergência,SulAmérica,298.31
+2026-03-15,Emergência,Unimed,810.58
+2026-03-15,Internação,Amil,201.66
+2026-03-15,Internação,Bradesco Saúde,995.54
+2026-03-15,Internação,Particular,204.72
+2026-03-15,Pronto Atendimento,Amil,543.62
+2026-03-15,Pronto Atendimento,Bradesco Saúde,304.09
+2026-03-15,Pronto Atendimento,Particular,528.1
+2026-03-15,Pronto Atendimento,Unimed,556.39
+2026-03-16,Ambulatório,Bradesco Saúde,1796.86
+2026-03-16,Ambulatório,SulAmérica,205.41
+2026-03-16,Ambulatório,Unimed,264.04
+2026-03-16,Emergência,Amil,321.02
+2026-03-16,Emergência,Bradesco Saúde,627.52
+2026-03-16,Emergência,Particular,355.55
+2026-03-16,Emergência,Unimed,1208.25
+2026-03-16,Internação,Amil,403.19
+2026-03-16,Internação,Bradesco Saúde,244.83
+2026-03-16,Internação,Particular,209.77
+2026-03-16,Internação,SulAmérica,408.02
+2026-03-16,Internação,Unimed,695.58
+2026-03-16,Pronto Atendimento,Amil,196.3
+2026-03-16,Pronto Atendimento,Bradesco Saúde,422.37
+2026-03-16,Pronto Atendimento,Particular,462.31
+2026-03-16,Pronto Atendimento,Unimed,632.42
+2026-03-17,Ambulatório,Amil,280.53
+2026-03-17,Ambulatório,Particular,436.26
+2026-03-17,Ambulatório,Unimed,193.98
+2026-03-17,Emergência,Bradesco Saúde,440.26
+2026-03-17,Emergência,Particular,231.59
+2026-03-17,Emergência,Unimed,319.21
+2026-03-17,Internação,Amil,365.02
+2026-03-17,Internação,Particular,692.7
+2026-03-17,Internação,Unimed,510.44
+2026-03-17,Pronto Atendimento,Amil,980.06
+2026-03-17,Pronto Atendimento,Bradesco Saúde,735.6
+2026-03-17,Pronto Atendimento,Particular,812.83
+2026-03-17,Pronto Atendimento,SulAmérica,179.59
+2026-03-17,Pronto Atendimento,Unimed,1025.1
+2026-03-18,Ambulatório,Bradesco Saúde,1072.61
+2026-03-18,Ambulatório,SulAmérica,425.22
+2026-03-18,Emergência,Bradesco Saúde,165.28
+2026-03-18,Emergência,Unimed,368.17
+2026-03-18,Internação,Amil,718.62
+2026-03-18,Internação,Particular,575.22
+2026-03-18,Internação,Unimed,866.42
+2026-03-18,Pronto Atendimento,Amil,242.69
+2026-03-18,Pronto Atendimento,Bradesco Saúde,211.8
+2026-03-18,Pronto Atendimento,Unimed,1190.4
+2026-03-19,Ambulatório,Particular,441.11
+2026-03-19,Ambulatório,SulAmérica,405.48
+2026-03-19,Ambulatório,Unimed,493.27
+2026-03-19,Emergência,Bradesco Saúde,259.5
+2026-03-19,Emergência,Particular,341.33
+2026-03-19,Emergência,SulAmérica,209.47
+2026-03-19,Emergência,Unimed,1017.02
+2026-03-19,Internação,Amil,349.23
+2026-03-19,Internação,Unimed,498.33
+2026-03-19,Pronto Atendimento,Bradesco Saúde,2164.93
+2026-03-19,Pronto Atendimento,Unimed,513.08
+2026-03-20,Ambulatório,Bradesco Saúde,496.87
+2026-03-20,Ambulatório,SulAmérica,74.18
+2026-03-20,Ambulatório,Unimed,816.68
+2026-03-20,Emergência,Amil,294.03
+2026-03-20,Emergência,Bradesco Saúde,363.56
+2026-03-20,Internação,Bradesco Saúde,706.14
+2026-03-20,Internação,Particular,335.76
+2026-03-20,Pronto Atendimento,Amil,270.87
+2026-03-20,Pronto Atendimento,Bradesco Saúde,156.53
+2026-03-20,Pronto Atendimento,Particular,256.76
+2026-03-20,Pronto Atendimento,SulAmérica,1412.74
+2026-03-20,Pronto Atendimento,Unimed,849.69
+2026-03-21,Ambulatório,Amil,436.87
+2026-03-21,Ambulatório,Unimed,943.25
+2026-03-21,Emergência,Bradesco Saúde,823.38
+2026-03-21,Emergência,Particular,248.39
+2026-03-21,Internação,Bradesco Saúde,569.16
+2026-03-21,Internação,Unimed,559.35
+2026-03-21,Pronto Atendimento,Amil,242.78
+2026-03-21,Pronto Atendimento,Bradesco Saúde,870.11
+2026-03-21,Pronto Atendimento,Particular,1604.93
+2026-03-21,Pronto Atendimento,SulAmérica,195.86
+2026-03-21,Pronto Atendimento,Unimed,916.12
+2026-03-22,Ambulatório,Amil,616.91
+2026-03-22,Ambulatório,Particular,297.19
+2026-03-22,Ambulatório,SulAmérica,405.6
+2026-03-22,Ambulatório,Unimed,211.02
+2026-03-22,Emergência,Bradesco Saúde,104.95
+2026-03-22,Emergência,Particular,1497.24
+2026-03-22,Emergência,Unimed,1912.89
+2026-03-22,Internação,Bradesco Saúde,701.34
+2026-03-22,Internação,Unimed,234.21
+2026-03-22,Pronto Atendimento,Bradesco Saúde,658.78
+2026-03-22,Pronto Atendimento,Particular,344.11
+2026-03-22,Pronto Atendimento,SulAmérica,449.53
+2026-03-22,Pronto Atendimento,Unimed,434.29
+2026-03-23,Ambulatório,Bradesco Saúde,205.57
+2026-03-23,Ambulatório,SulAmérica,573.49
+2026-03-23,Ambulatório,Unimed,668.4
+2026-03-23,Emergência,Bradesco Saúde,288.86
+2026-03-23,Emergência,Unimed,1632.94
+2026-03-23,Internação,Bradesco Saúde,285.12
+2026-03-23,Internação,Particular,949.25
+2026-03-23,Internação,Unimed,754.42
+2026-03-23,Pronto Atendimento,Amil,1231.34
+2026-03-23,Pronto Atendimento,Bradesco Saúde,438.28
+2026-03-23,Pronto Atendimento,Particular,355.6
+2026-03-23,Pronto Atendimento,SulAmérica,498.68
+2026-03-23,Pronto Atendimento,Unimed,2540.34
+2026-03-24,Ambulatório,Amil,120.36
+2026-03-24,Ambulatório,SulAmérica,121.53
+2026-03-24,Ambulatório,Unimed,639.95
+2026-03-24,Emergência,Amil,1228.64
+2026-03-24,Emergência,Bradesco Saúde,897.97
+2026-03-24,Emergência,Unimed,487.68
+2026-03-24,Internação,Amil,674.3
+2026-03-24,Internação,SulAmérica,198.78
+2026-03-24,Internação,Unimed,320.14
+2026-03-24,Pronto Atendimento,Amil,86.28
+2026-03-24,Pronto Atendimento,Bradesco Saúde,399.08
+2026-03-24,Pronto Atendimento,Particular,148.63
+2026-03-24,Pronto Atendimento,Unimed,1220.64
+2026-03-25,Ambulatório,Amil,347.24
+2026-03-25,Ambulatório,Bradesco Saúde,805.95
+2026-03-25,Ambulatório,Particular,203.81
+2026-03-25,Ambulatório,SulAmérica,285.88
+2026-03-25,Ambulatório,Unimed,323.81
+2026-03-25,Emergência,Amil,990.83
+2026-03-25,Emergência,Bradesco Saúde,376.3
+2026-03-25,Emergência,SulAmérica,1158.02
+2026-03-25,Emergência,Unimed,1401.16
+2026-03-25,Internação,Amil,107.27
+2026-03-25,Internação,Unimed,1068.44
+2026-03-25,Pronto Atendimento,Amil,126.47
+2026-03-25,Pronto Atendimento,Bradesco Saúde,1446.11
+2026-03-25,Pronto Atendimento,Particular,566.73
+2026-03-25,Pronto Atendimento,SulAmérica,388.51
+2026-03-25,Pronto Atendimento,Unimed,450.9
+2026-03-26,Ambulatório,Bradesco Saúde,288.32
+2026-03-26,Ambulatório,Particular,90.89
+2026-03-26,Ambulatório,SulAmérica,158.4
+2026-03-26,Emergência,Amil,1820.55
+2026-03-26,Emergência,Particular,136.2
+2026-03-26,Emergência,SulAmérica,948.67
+2026-03-26,Emergência,Unimed,511.71
+2026-03-26,Internação,Amil,207.66
+2026-03-26,Internação,Bradesco Saúde,1348.76
+2026-03-26,Internação,Unimed,266.74
+2026-03-26,Pronto Atendimento,Bradesco Saúde,158.65
+2026-03-26,Pronto Atendimento,Particular,224.67
+2026-03-26,Pronto Atendimento,SulAmérica,1529.53
+2026-03-26,Pronto Atendimento,Unimed,392.81
+2026-03-27,Ambulatório,Amil,223.35
+2026-03-27,Ambulatório,Bradesco Saúde,239.51
+2026-03-27,Ambulatório,Particular,242.16
+2026-03-27,Ambulatório,SulAmérica,122.91
+2026-03-27,Ambulatório,Unimed,183.57
+2026-03-27,Emergência,Bradesco Saúde,431.6
+2026-03-27,Emergência,Particular,312.09
+2026-03-27,Emergência,SulAmérica,786.82
+2026-03-27,Emergência,Unimed,325.54
+2026-03-27,Internação,Bradesco Saúde,283.64
+2026-03-27,Internação,Unimed,163.8
+2026-03-27,Pronto Atendimento,Amil,525.02
+2026-03-27,Pronto Atendimento,Bradesco Saúde,1168.16
+2026-03-27,Pronto Atendimento,Particular,1448.73
+2026-03-27,Pronto Atendimento,SulAmérica,635.91
+2026-03-27,Pronto Atendimento,Unimed,744.33
+2026-03-28,Ambulatório,Amil,321.69
+2026-03-28,Ambulatório,Bradesco Saúde,222.79
+2026-03-28,Ambulatório,Particular,501.93
+2026-03-28,Ambulatório,Unimed,425.7
+2026-03-28,Emergência,Bradesco Saúde,1949.97
+2026-03-28,Emergência,Unimed,494.88
+2026-03-28,Internação,Particular,1062.35
+2026-03-28,Internação,SulAmérica,723.13
+2026-03-28,Pronto Atendimento,Amil,377.05
+2026-03-28,Pronto Atendimento,Bradesco Saúde,444.38
+2026-03-28,Pronto Atendimento,Particular,460.6
+2026-03-28,Pronto Atendimento,Unimed,780.56
+2026-03-29,Ambulatório,Amil,191.82
+2026-03-29,Ambulatório,Bradesco Saúde,514.72
+2026-03-29,Ambulatório,SulAmérica,348.47
+2026-03-29,Ambulatório,Unimed,1012.24
+2026-03-29,Emergência,Bradesco Saúde,828.85
+2026-03-29,Emergência,Unimed,108.72
+2026-03-29,Internação,Amil,320.55
+2026-03-29,Internação,Bradesco Saúde,620.85
+2026-03-29,Pronto Atendimento,Amil,74.21
+2026-03-29,Pronto Atendimento,SulAmérica,396.55
+2026-03-29,Pronto Atendimento,Unimed,795.29
+2026-03-30,Ambulatório,SulAmérica,219.19
+2026-03-30,Ambulatório,Unimed,720.55
+2026-03-30,Emergência,Bradesco Saúde,2131.76
+2026-03-30,Emergência,Particular,542.68
+2026-03-30,Emergência,SulAmérica,467.57
+2026-03-30,Emergência,Unimed,218.51
+2026-03-30,Internação,Bradesco Saúde,224.67
+2026-03-30,Internação,Particular,751.78
+2026-03-30,Internação,SulAmérica,296.0
+2026-03-30,Pronto Atendimento,Amil,885.89
+2026-03-30,Pronto Atendimento,Bradesco Saúde,164.83
+2026-03-30,Pronto Atendimento,Particular,72.09
+2026-03-30,Pronto Atendimento,SulAmérica,244.25
+2026-03-30,Pronto Atendimento,Unimed,1122.28
+2026-03-31,Ambulatório,Amil,388.13
+2026-03-31,Ambulatório,Bradesco Saúde,133.16
+2026-03-31,Ambulatório,Particular,1332.34
+2026-03-31,Ambulatório,Unimed,954.15
+2026-03-31,Emergência,Amil,264.72
+2026-03-31,Emergência,Particular,556.13
+2026-03-31,Emergência,SulAmérica,816.29
+2026-03-31,Emergência,Unimed,436.25
+2026-03-31,Internação,Amil,190.84
+2026-03-31,Internação,Bradesco Saúde,212.7
+2026-03-31,Internação,Particular,340.0
+2026-03-31,Internação,SulAmérica,141.9
+2026-03-31,Internação,Unimed,1222.6
+2026-03-31,Pronto Atendimento,Amil,181.8
+2026-03-31,Pronto Atendimento,Bradesco Saúde,1289.09
+2026-03-31,Pronto Atendimento,Particular,163.82
+2026-03-31,Pronto Atendimento,SulAmérica,790.46
+2026-03-31,Pronto Atendimento,Unimed,153.42
+2026-04-01,Ambulatório,Amil,139.18
+2026-04-01,Ambulatório,Bradesco Saúde,347.49
+2026-04-01,Ambulatório,Particular,64.81
+2026-04-01,Ambulatório,Unimed,242.72
+2026-04-01,Emergência,Amil,1332.73
+2026-04-01,Emergência,Bradesco Saúde,140.05
+2026-04-01,Emergência,Particular,361.33
+2026-04-01,Internação,SulAmérica,275.28
+2026-04-01,Pronto Atendimento,Amil,519.78
+2026-04-01,Pronto Atendimento,Bradesco Saúde,618.88
+2026-04-01,Pronto Atendimento,Particular,318.28
+2026-04-01,Pronto Atendimento,SulAmérica,1170.66
+2026-04-02,Ambulatório,Amil,136.3
+2026-04-02,Ambulatório,Particular,152.57
+2026-04-02,Ambulatório,SulAmérica,1017.8
+2026-04-02,Ambulatório,Unimed,140.73
+2026-04-02,Emergência,Amil,301.71
+2026-04-02,Emergência,Bradesco Saúde,957.19
+2026-04-02,Emergência,Unimed,448.43
+2026-04-02,Internação,Amil,996.33
+2026-04-02,Internação,Particular,950.36
+2026-04-02,Pronto Atendimento,Amil,438.9
+2026-04-02,Pronto Atendimento,Particular,521.17
+2026-04-02,Pronto Atendimento,SulAmérica,368.5
+2026-04-02,Pronto Atendimento,Unimed,984.03
+2026-04-03,Ambulatório,Bradesco Saúde,805.28
+2026-04-03,Ambulatório,Particular,122.04
+2026-04-03,Ambulatório,SulAmérica,75.07
+2026-04-03,Ambulatório,Unimed,240.11
+2026-04-03,Emergência,Amil,152.78
+2026-04-03,Emergência,Particular,671.06
+2026-04-03,Emergência,SulAmérica,299.44
+2026-04-03,Emergência,Unimed,392.92
+2026-04-03,Internação,Amil,228.06
+2026-04-03,Internação,Bradesco Saúde,1669.88
+2026-04-03,Internação,Unimed,335.54
+2026-04-03,Pronto Atendimento,Amil,745.93
+2026-04-03,Pronto Atendimento,Bradesco Saúde,931.04
+2026-04-03,Pronto Atendimento,Particular,379.91
+2026-04-03,Pronto Atendimento,SulAmérica,223.1
+2026-04-03,Pronto Atendimento,Unimed,1158.41
+2026-04-04,Ambulatório,Bradesco Saúde,117.54
+2026-04-04,Ambulatório,Particular,239.25
+2026-04-04,Ambulatório,Unimed,132.57
+2026-04-04,Emergência,Bradesco Saúde,344.8
+2026-04-04,Emergência,SulAmérica,263.38
+2026-04-04,Emergência,Unimed,611.67
+2026-04-04,Internação,Bradesco Saúde,221.43
+2026-04-04,Internação,Unimed,720.52
+2026-04-04,Pronto Atendimento,Amil,439.62
+2026-04-04,Pronto Atendimento,Bradesco Saúde,603.62
+2026-04-04,Pronto Atendimento,Particular,452.94
+2026-04-04,Pronto Atendimento,SulAmérica,827.23
+2026-04-04,Pronto Atendimento,Unimed,373.0
+2026-04-05,Ambulatório,Amil,130.58
+2026-04-05,Ambulatório,Bradesco Saúde,65.54
+2026-04-05,Ambulatório,Particular,188.74
+2026-04-05,Ambulatório,Unimed,991.73
+2026-04-05,Emergência,Amil,311.82
+2026-04-05,Emergência,Particular,357.86
+2026-04-05,Emergência,Unimed,562.87
+2026-04-05,Internação,Amil,236.61
+2026-04-05,Internação,Unimed,375.69
+2026-04-05,Pronto Atendimento,Amil,147.02
+2026-04-05,Pronto Atendimento,Bradesco Saúde,213.77
+2026-04-05,Pronto Atendimento,Unimed,1233.35
+2026-04-06,Ambulatório,Amil,217.62
+2026-04-06,Ambulatório,Particular,122.99
+2026-04-06,Emergência,Amil,1185.26
+2026-04-06,Emergência,Bradesco Saúde,1113.16
+2026-04-06,Emergência,Particular,728.77
+2026-04-06,Emergência,Unimed,643.94
+2026-04-06,Internação,Amil,201.46
+2026-04-06,Internação,Bradesco Saúde,200.85
+2026-04-06,Internação,Unimed,445.55
+2026-04-06,Pronto Atendimento,Amil,833.91
+2026-04-06,Pronto Atendimento,Bradesco Saúde,816.63
+2026-04-06,Pronto Atendimento,Particular,1038.84
+2026-04-06,Pronto Atendimento,SulAmérica,546.68
+2026-04-06,Pronto Atendimento,Unimed,105.68
+2026-04-07,Ambulatório,Bradesco Saúde,254.87
+2026-04-07,Emergência,Amil,1424.88
+2026-04-07,Emergência,Bradesco Saúde,556.58
+2026-04-07,Emergência,Particular,368.62
+2026-04-07,Emergência,Unimed,299.48
+2026-04-07,Internação,Bradesco Saúde,416.86
+2026-04-07,Internação,SulAmérica,1073.91
+2026-04-07,Internação,Unimed,701.91
+2026-04-07,Pronto Atendimento,Amil,322.63
+2026-04-07,Pronto Atendimento,Bradesco Saúde,667.2
+2026-04-07,Pronto Atendimento,Unimed,1072.25
+2026-04-08,Ambulatório,Amil,121.18
+2026-04-08,Ambulatório,Bradesco Saúde,711.91
+2026-04-08,Ambulatório,Unimed,307.44
+2026-04-08,Emergência,Amil,334.34
+2026-04-08,Emergência,Bradesco Saúde,134.84
+2026-04-08,Emergência,Particular,684.94
+2026-04-08,Emergência,SulAmérica,454.35
+2026-04-08,Emergência,Unimed,1113.38
+2026-04-08,Internação,Amil,3233.51
+2026-04-08,Internação,Unimed,1059.04
+2026-04-08,Pronto Atendimento,Amil,1001.73
+2026-04-08,Pronto Atendimento,Bradesco Saúde,426.03
+2026-04-08,Pronto Atendimento,Particular,262.94
+2026-04-08,Pronto Atendimento,SulAmérica,774.41
+2026-04-08,Pronto Atendimento,Unimed,562.63
+2026-04-09,Ambulatório,Amil,347.74
+2026-04-09,Ambulatório,Unimed,556.22
+2026-04-09,Emergência,Unimed,519.79
+2026-04-09,Internação,Bradesco Saúde,295.92
+2026-04-09,Internação,SulAmérica,1065.84
+2026-04-09,Pronto Atendimento,Amil,669.41
+2026-04-09,Pronto Atendimento,Bradesco Saúde,1887.11
+2026-04-09,Pronto Atendimento,Particular,1266.88
+2026-04-09,Pronto Atendimento,Unimed,1031.53
+2026-04-10,Ambulatório,Amil,180.88
+2026-04-10,Ambulatório,Bradesco Saúde,1053.13
+2026-04-10,Ambulatório,Unimed,1771.17
+2026-04-10,Emergência,Amil,217.07
+2026-04-10,Emergência,Bradesco Saúde,203.43
+2026-04-10,Emergência,Particular,135.55
+2026-04-10,Emergência,Unimed,437.27
+2026-04-10,Internação,Amil,570.99
+2026-04-10,Pronto Atendimento,Amil,337.89
+2026-04-10,Pronto Atendimento,Bradesco Saúde,624.98
+2026-04-10,Pronto Atendimento,Particular,607.95
+2026-04-10,Pronto Atendimento,SulAmérica,778.69
+2026-04-10,Pronto Atendimento,Unimed,1176.82
+2026-04-11,Ambulatório,Amil,711.4
+2026-04-11,Ambulatório,Bradesco Saúde,625.97
+2026-04-11,Ambulatório,Particular,448.47
+2026-04-11,Ambulatório,Unimed,538.49
+2026-04-11,Emergência,Amil,729.32
+2026-04-11,Emergência,Bradesco Saúde,359.79
+2026-04-11,Emergência,SulAmérica,555.27
+2026-04-11,Emergência,Unimed,404.88
+2026-04-11,Internação,Particular,317.94
+2026-04-11,Internação,SulAmérica,519.01
+2026-04-11,Internação,Unimed,234.86
+2026-04-11,Pronto Atendimento,Amil,526.3
+2026-04-11,Pronto Atendimento,Bradesco Saúde,94.66
+2026-04-11,Pronto Atendimento,Particular,453.54
+2026-04-11,Pronto Atendimento,SulAmérica,634.17
+2026-04-11,Pronto Atendimento,Unimed,1134.55
+2026-04-12,Ambulatório,Amil,223.22
+2026-04-12,Ambulatório,Particular,283.81
+2026-04-12,Ambulatório,SulAmérica,171.95
+2026-04-12,Emergência,Amil,192.96
+2026-04-12,Emergência,Bradesco Saúde,171.6
+2026-04-12,Emergência,SulAmérica,135.86
+2026-04-12,Internação,Amil,160.77
+2026-04-12,Internação,Bradesco Saúde,1264.96
+2026-04-12,Pronto Atendimento,Amil,170.01
+2026-04-12,Pronto Atendimento,Bradesco Saúde,406.98
+2026-04-12,Pronto Atendimento,Particular,823.59
+2026-04-12,Pronto Atendimento,SulAmérica,221.04
+2026-04-12,Pronto Atendimento,Unimed,974.2
+2026-04-13,Ambulatório,Amil,118.29
+2026-04-13,Ambulatório,SulAmérica,343.4
+2026-04-13,Emergência,Amil,1841.56
+2026-04-13,Emergência,Particular,353.61
+2026-04-13,Emergência,SulAmérica,304.02
+2026-04-13,Emergência,Unimed,741.26
+2026-04-13,Internação,Unimed,1665.7
+2026-04-13,Pronto Atendimento,Amil,467.74
+2026-04-13,Pronto Atendimento,Particular,192.32
+2026-04-13,Pronto Atendimento,Unimed,1522.1
+2026-04-14,Ambulatório,Amil,1110.89
+2026-04-14,Ambulatório,Bradesco Saúde,749.71
+2026-04-14,Ambulatório,SulAmérica,116.06
+2026-04-14,Ambulatório,Unimed,526.98
+2026-04-14,Emergência,Bradesco Saúde,435.89
+2026-04-14,Emergência,Particular,294.72
+2026-04-14,Emergência,Unimed,2097.03
+2026-04-14,Internação,Amil,821.31
+2026-04-14,Internação,Bradesco Saúde,296.53
+2026-04-14,Internação,Unimed,200.9
+2026-04-14,Pronto Atendimento,Amil,519.14
+2026-04-14,Pronto Atendimento,Bradesco Saúde,1052.05
+2026-04-14,Pronto Atendimento,Particular,262.86
+2026-04-14,Pronto Atendimento,SulAmérica,1048.01
+2026-04-14,Pronto Atendimento,Unimed,424.21
+2026-04-15,Ambulatório,Bradesco Saúde,177.05
+2026-04-15,Ambulatório,SulAmérica,131.56
+2026-04-15,Ambulatório,Unimed,656.99
+2026-04-15,Emergência,Amil,120.15
+2026-04-15,Emergência,SulAmérica,1277.01
+2026-04-15,Emergência,Unimed,241.35
+2026-04-15,Internação,Bradesco Saúde,441.69
+2026-04-15,Pronto Atendimento,Amil,616.46
+2026-04-15,Pronto Atendimento,Bradesco Saúde,710.9
+2026-04-15,Pronto Atendimento,Particular,276.03
+2026-04-15,Pronto Atendimento,SulAmérica,385.29
+2026-04-15,Pronto Atendimento,Unimed,1238.49
+2026-04-16,Ambulatório,Amil,227.78
+2026-04-16,Ambulatório,SulAmérica,139.58
+2026-04-16,Ambulatório,Unimed,172.32
+2026-04-16,Emergência,Amil,222.66
+2026-04-16,Emergência,Particular,240.98
+2026-04-16,Internação,Amil,324.72
+2026-04-16,Internação,Particular,323.85
+2026-04-16,Internação,Unimed,855.88
+2026-04-16,Pronto Atendimento,Amil,1329.33
+2026-04-16,Pronto Atendimento,Particular,901.92
+2026-04-16,Pronto Atendimento,SulAmérica,328.13
+2026-04-16,Pronto Atendimento,Unimed,2118.06
+2026-04-17,Ambulatório,Amil,289.57
+2026-04-17,Ambulatório,Bradesco Saúde,1089.62
+2026-04-17,Ambulatório,Particular,113.65
+2026-04-17,Ambulatório,SulAmérica,521.28
+2026-04-17,Emergência,Bradesco Saúde,463.01
+2026-04-17,Emergência,SulAmérica,449.87
+2026-04-17,Emergência,Unimed,1699.3
+2026-04-17,Internação,Amil,121.04
+2026-04-17,Internação,Bradesco Saúde,1098.81
+2026-04-17,Pronto Atendimento,Amil,1138.24
+2026-04-17,Pronto Atendimento,Bradesco Saúde,570.55
+2026-04-17,Pronto Atendimento,Particular,428.48
+2026-04-17,Pronto Atendimento,SulAmérica,318.37
+2026-04-17,Pronto Atendimento,Unimed,547.46
+2026-04-18,Ambulatório,Amil,357.62
+2026-04-18,Ambulatório,Particular,1558.25
+2026-04-18,Ambulatório,SulAmérica,433.93
+2026-04-18,Ambulatório,Unimed,77.35
+2026-04-18,Emergência,Amil,2468.57
+2026-04-18,Emergência,Bradesco Saúde,1473.69
+2026-04-18,Emergência,Particular,351.78
+2026-04-18,Emergência,Unimed,405.27
+2026-04-18,Internação,Amil,184.2
+2026-04-18,Internação,Bradesco Saúde,323.12
+2026-04-18,Internação,Particular,183.75
+2026-04-18,Internação,SulAmérica,390.85
+2026-04-18,Internação,Unimed,769.48
+2026-04-18,Pronto Atendimento,Amil,214.03
+2026-04-18,Pronto Atendimento,Bradesco Saúde,322.76
+2026-04-18,Pronto Atendimento,Particular,675.04
+2026-04-18,Pronto Atendimento,Unimed,512.4
+2026-04-19,Ambulatório,Amil,110.12
+2026-04-19,Ambulatório,Bradesco Saúde,282.9
+2026-04-19,Ambulatório,Particular,307.17
+2026-04-19,Ambulatório,SulAmérica,211.39
+2026-04-19,Ambulatório,Unimed,1050.45
+2026-04-19,Emergência,Amil,584.79
+2026-04-19,Emergência,Bradesco Saúde,1278.12
+2026-04-19,Emergência,SulAmérica,325.15
+2026-04-19,Emergência,Unimed,779.49
+2026-04-19,Internação,Bradesco Saúde,1604.38
+2026-04-19,Internação,Unimed,306.2
+2026-04-19,Pronto Atendimento,Amil,80.47
+2026-04-19,Pronto Atendimento,Bradesco Saúde,1243.57
+2026-04-19,Pronto Atendimento,Particular,663.66
+2026-04-19,Pronto Atendimento,SulAmérica,378.16
+2026-04-19,Pronto Atendimento,Unimed,122.52
+2026-04-20,Ambulatório,Amil,181.42
+2026-04-20,Ambulatório,Unimed,281.58
+2026-04-20,Emergência,Amil,601.83
+2026-04-20,Emergência,Bradesco Saúde,250.59
+2026-04-20,Emergência,Particular,524.35
+2026-04-20,Internação,Particular,1538.6
+2026-04-20,Internação,Unimed,865.39
+2026-04-20,Pronto Atendimento,Amil,104.96
+2026-04-20,Pronto Atendimento,Bradesco Saúde,764.52
+2026-04-20,Pronto Atendimento,SulAmérica,87.61
+2026-04-20,Pronto Atendimento,Unimed,604.81
+2026-04-21,Ambulatório,Amil,113.37
+2026-04-21,Ambulatório,Particular,326.43
+2026-04-21,Ambulatório,SulAmérica,254.59
+2026-04-21,Ambulatório,Unimed,928.06
+2026-04-21,Emergência,Amil,1146.03
+2026-04-21,Emergência,Bradesco Saúde,206.23
+2026-04-21,Emergência,Particular,202.82
+2026-04-21,Emergência,SulAmérica,327.93
+2026-04-21,Emergência,Unimed,1102.62
+2026-04-21,Internação,Amil,440.04
+2026-04-21,Internação,Unimed,493.34
+2026-04-21,Pronto Atendimento,Amil,250.13
+2026-04-21,Pronto Atendimento,Bradesco Saúde,728.55
+2026-04-21,Pronto Atendimento,Particular,137.65
+2026-04-21,Pronto Atendimento,SulAmérica,154.63
+2026-04-21,Pronto Atendimento,Unimed,293.9
+2026-04-22,Ambulatório,Particular,209.57
+2026-04-22,Ambulatório,SulAmérica,119.36
+2026-04-22,Ambulatório,Unimed,152.76
+2026-04-22,Emergência,Amil,439.9
+2026-04-22,Emergência,Bradesco Saúde,212.72
+2026-04-22,Emergência,Unimed,143.6
+2026-04-22,Internação,Particular,375.16
+2026-04-22,Internação,Unimed,1136.32
+2026-04-22,Pronto Atendimento,Amil,394.97
+2026-04-22,Pronto Atendimento,Bradesco Saúde,85.19
+2026-04-22,Pronto Atendimento,Particular,99.02
+2026-04-22,Pronto Atendimento,SulAmérica,414.21
+2026-04-22,Pronto Atendimento,Unimed,603.71
+2026-04-23,Ambulatório,Amil,1416.3
+2026-04-23,Ambulatório,Bradesco Saúde,72.18
+2026-04-23,Ambulatório,Particular,216.22
+2026-04-23,Emergência,Amil,965.28
+2026-04-23,Emergência,Particular,350.61
+2026-04-23,Emergência,SulAmérica,300.47
+2026-04-23,Emergência,Unimed,897.43
+2026-04-23,Internação,Amil,600.84
+2026-04-23,Internação,Bradesco Saúde,331.95
+2026-04-23,Internação,SulAmérica,579.48
+2026-04-23,Internação,Unimed,2852.47
+2026-04-23,Pronto Atendimento,Amil,1163.73
+2026-04-23,Pronto Atendimento,Bradesco Saúde,660.29
+2026-04-23,Pronto Atendimento,Particular,701.76
+2026-04-23,Pronto Atendimento,SulAmérica,396.53
+2026-04-23,Pronto Atendimento,Unimed,640.1
+2026-04-24,Ambulatório,SulAmérica,164.06
+2026-04-24,Ambulatório,Unimed,846.45
+2026-04-24,Emergência,Amil,145.42
+2026-04-24,Emergência,Bradesco Saúde,366.74
+2026-04-24,Emergência,Unimed,537.67
+2026-04-24,Internação,Bradesco Saúde,271.2
+2026-04-24,Internação,SulAmérica,1670.14
+2026-04-24,Pronto Atendimento,Bradesco Saúde,867.18
+2026-04-24,Pronto Atendimento,Particular,956.13
+2026-04-24,Pronto Atendimento,Unimed,1055.67
+2026-04-25,Ambulatório,Amil,262.5
+2026-04-25,Ambulatório,Bradesco Saúde,865.97
+2026-04-25,Ambulatório,SulAmérica,164.06
+2026-04-25,Emergência,Amil,121.92
+2026-04-25,Emergência,Bradesco Saúde,151.63
+2026-04-25,Emergência,Particular,144.09
+2026-04-25,Emergência,SulAmérica,596.31
+2026-04-25,Emergência,Unimed,630.58
+2026-04-25,Internação,Amil,664.84
+2026-04-25,Internação,Bradesco Saúde,604.9
+2026-04-25,Internação,Particular,1956.38
+2026-04-25,Internação,Unimed,273.7
+2026-04-25,Pronto Atendimento,Amil,408.49
+2026-04-25,Pronto Atendimento,Bradesco Saúde,504.56
+2026-04-25,Pronto Atendimento,Particular,563.82
+2026-04-25,Pronto Atendimento,SulAmérica,137.23
+2026-04-25,Pronto Atendimento,Unimed,803.24
+2026-04-26,Ambulatório,Particular,69.67
+2026-04-26,Ambulatório,Unimed,225.49
+2026-04-26,Emergência,Amil,1409.0
+2026-04-26,Emergência,Bradesco Saúde,288.94
+2026-04-26,Emergência,Particular,207.87
+2026-04-26,Emergência,SulAmérica,209.75
+2026-04-26,Emergência,Unimed,258.59
+2026-04-26,Internação,Amil,429.06
+2026-04-26,Internação,Bradesco Saúde,967.92
+2026-04-26,Internação,SulAmérica,186.75
+2026-04-26,Internação,Unimed,225.0
+2026-04-26,Pronto Atendimento,Amil,535.09
+2026-04-26,Pronto Atendimento,Bradesco Saúde,689.78
+2026-04-26,Pronto Atendimento,SulAmérica,264.2
+2026-04-26,Pronto Atendimento,Unimed,1450.47
+2026-04-27,Ambulatório,Bradesco Saúde,769.63
+2026-04-27,Ambulatório,SulAmérica,955.69
+2026-04-27,Ambulatório,Unimed,1317.13
+2026-04-27,Emergência,Amil,704.36
+2026-04-27,Emergência,Particular,208.94
+2026-04-27,Emergência,SulAmérica,187.88
+2026-04-27,Internação,SulAmérica,1330.76
+2026-04-27,Internação,Unimed,935.09
+2026-04-27,Pronto Atendimento,Amil,402.16
+2026-04-27,Pronto Atendimento,Particular,889.8
+2026-04-27,Pronto Atendimento,SulAmérica,576.51
+2026-04-27,Pronto Atendimento,Unimed,83.94
+2026-04-28,Ambulatório,Amil,224.83
+2026-04-28,Ambulatório,Bradesco Saúde,413.19
+2026-04-28,Ambulatório,Particular,109.61
+2026-04-28,Ambulatório,Unimed,1073.38
+2026-04-28,Emergência,Amil,773.43
+2026-04-28,Emergência,Bradesco Saúde,222.66
+2026-04-28,Emergência,Particular,1270.51
+2026-04-28,Emergência,Unimed,585.43
+2026-04-28,Internação,Amil,301.18
+2026-04-28,Internação,Bradesco Saúde,208.92
+2026-04-28,Internação,Particular,1431.57
+2026-04-28,Internação,Unimed,2175.96
+2026-04-28,Pronto Atendimento,Amil,291.98
+2026-04-28,Pronto Atendimento,Bradesco Saúde,467.24
+2026-04-28,Pronto Atendimento,Particular,626.7
+2026-04-28,Pronto Atendimento,SulAmérica,357.39
+2026-04-28,Pronto Atendimento,Unimed,1241.81
+2026-04-29,Ambulatório,Particular,481.83
+2026-04-29,Ambulatório,SulAmérica,433.45
+2026-04-29,Ambulatório,Unimed,507.5
+2026-04-29,Emergência,Amil,703.27
+2026-04-29,Emergência,Particular,241.47
+2026-04-29,Emergência,Unimed,518.62
+2026-04-29,Internação,Amil,272.37
+2026-04-29,Internação,Unimed,210.44
+2026-04-29,Pronto Atendimento,Amil,250.4
+2026-04-29,Pronto Atendimento,Bradesco Saúde,1229.18
+2026-04-29,Pronto Atendimento,Particular,1520.2
+2026-04-29,Pronto Atendimento,SulAmérica,283.32
+2026-04-29,Pronto Atendimento,Unimed,465.25
+2026-04-30,Ambulatório,Amil,71.71
+2026-04-30,Ambulatório,Bradesco Saúde,110.93
+2026-04-30,Ambulatório,Particular,1187.68
+2026-04-30,Ambulatório,SulAmérica,112.85
+2026-04-30,Ambulatório,Unimed,326.7
+2026-04-30,Emergência,Bradesco Saúde,831.51
+2026-04-30,Emergência,Particular,528.67
+2026-04-30,Emergência,Unimed,908.78
+2026-04-30,Internação,Bradesco Saúde,1286.97
+2026-04-30,Internação,Unimed,479.76
+2026-04-30,Pronto Atendimento,Bradesco Saúde,698.87
+2026-04-30,Pronto Atendimento,Particular,530.26
+2026-04-30,Pronto Atendimento,SulAmérica,1662.4
+2026-04-30,Pronto Atendimento,Unimed,575.84
+2026-05-01,Emergência,Amil,842.77
+2026-05-01,Emergência,Unimed,512.04
+2026-05-01,Internação,Bradesco Saúde,1192.1
+2026-05-01,Pronto Atendimento,Amil,1195.58
+2026-05-01,Pronto Atendimento,Bradesco Saúde,822.38
+2026-05-01,Pronto Atendimento,SulAmérica,485.01
+2026-05-01,Pronto Atendimento,Unimed,689.45
+2026-05-02,Ambulatório,Amil,166.03
+2026-05-02,Ambulatório,Bradesco Saúde,503.06
+2026-05-02,Ambulatório,Particular,1040.77
+2026-05-02,Ambulatório,Unimed,538.15
+2026-05-02,Emergência,Bradesco Saúde,842.9
+2026-05-02,Emergência,Unimed,2350.41
+2026-05-02,Internação,Particular,517.53
+2026-05-02,Internação,Unimed,467.0
+2026-05-02,Pronto Atendimento,Amil,497.1
+2026-05-02,Pronto Atendimento,Bradesco Saúde,707.93
+2026-05-02,Pronto Atendimento,Particular,842.83
+2026-05-02,Pronto Atendimento,SulAmérica,218.85
+2026-05-02,Pronto Atendimento,Unimed,670.13
+2026-05-03,Ambulatório,Amil,210.63
+2026-05-03,Emergência,Amil,342.13
+2026-05-03,Emergência,Bradesco Saúde,589.49
+2026-05-03,Emergência,Particular,1409.06
+2026-05-03,Emergência,Unimed,906.28
+2026-05-03,Internação,Bradesco Saúde,299.43
+2026-05-03,Internação,Particular,208.38
+2026-05-03,Pronto Atendimento,Amil,221.93
+2026-05-03,Pronto Atendimento,Bradesco Saúde,537.97
+2026-05-03,Pronto Atendimento,Particular,116.82
+2026-05-03,Pronto Atendimento,SulAmérica,645.56
+2026-05-03,Pronto Atendimento,Unimed,412.33
+2026-05-04,Ambulatório,Amil,142.83
+2026-05-04,Ambulatório,Bradesco Saúde,494.31
+2026-05-04,Ambulatório,Particular,249.62
+2026-05-04,Ambulatório,SulAmérica,396.86
+2026-05-04,Ambulatório,Unimed,237.24
+2026-05-04,Emergência,Amil,292.53
+2026-05-04,Emergência,Bradesco Saúde,1674.27
+2026-05-04,Emergência,SulAmérica,118.62
+2026-05-04,Internação,Amil,513.62
+2026-05-04,Internação,SulAmérica,180.56
+2026-05-04,Internação,Unimed,214.71
+2026-05-04,Pronto Atendimento,Amil,598.61
+2026-05-04,Pronto Atendimento,Bradesco Saúde,267.23
+2026-05-04,Pronto Atendimento,Particular,483.38
+2026-05-04,Pronto Atendimento,SulAmérica,1021.17
+2026-05-04,Pronto Atendimento,Unimed,1415.08
+2026-05-05,Ambulatório,Amil,165.81
+2026-05-05,Ambulatório,Bradesco Saúde,671.75
+2026-05-05,Emergência,Amil,200.81
+2026-05-05,Emergência,Bradesco Saúde,160.66
+2026-05-05,Emergência,SulAmérica,180.51
+2026-05-05,Emergência,Unimed,1674.79
+2026-05-05,Internação,Amil,184.66
+2026-05-05,Internação,Particular,420.38
+2026-05-05,Internação,Unimed,982.17
+2026-05-05,Pronto Atendimento,Amil,375.81
+2026-05-05,Pronto Atendimento,Bradesco Saúde,927.83
+2026-05-05,Pronto Atendimento,Particular,85.5
+2026-05-05,Pronto Atendimento,SulAmérica,244.23
+2026-05-05,Pronto Atendimento,Unimed,1057.44
+2026-05-06,Ambulatório,Bradesco Saúde,129.7
+2026-05-06,Ambulatório,Particular,472.58
+2026-05-06,Emergência,Amil,1499.49
+2026-05-06,Emergência,Bradesco Saúde,1503.01
+2026-05-06,Emergência,SulAmérica,640.15
+2026-05-06,Emergência,Unimed,1422.87
+2026-05-06,Internação,Amil,199.98
+2026-05-06,Internação,Bradesco Saúde,237.88
+2026-05-06,Pronto Atendimento,Amil,186.15
+2026-05-06,Pronto Atendimento,Bradesco Saúde,748.03
+2026-05-06,Pronto Atendimento,Particular,244.09
+2026-05-06,Pronto Atendimento,SulAmérica,1786.37
+2026-05-06,Pronto Atendimento,Unimed,1700.67
+2026-05-07,Ambulatório,Amil,295.87
+2026-05-07,Ambulatório,Bradesco Saúde,63.33
+2026-05-07,Ambulatório,Particular,176.87
+2026-05-07,Ambulatório,SulAmérica,304.53
+2026-05-07,Emergência,Amil,206.0
+2026-05-07,Emergência,Bradesco Saúde,128.72
+2026-05-07,Emergência,Unimed,753.48
+2026-05-07,Internação,Amil,658.35
+2026-05-07,Internação,Particular,399.81
+2026-05-07,Pronto Atendimento,Amil,661.8
+2026-05-07,Pronto Atendimento,Bradesco Saúde,517.28
+2026-05-07,Pronto Atendimento,Particular,288.68
+2026-05-07,Pronto Atendimento,SulAmérica,411.76
+2026-05-07,Pronto Atendimento,Unimed,461.54
+2026-05-08,Ambulatório,Amil,263.05
+2026-05-08,Ambulatório,Bradesco Saúde,134.13
+2026-05-08,Ambulatório,Particular,168.21
+2026-05-08,Ambulatório,SulAmérica,288.82
+2026-05-08,Ambulatório,Unimed,581.33
+2026-05-08,Emergência,Amil,339.01
+2026-05-08,Emergência,Bradesco Saúde,167.18
+2026-05-08,Emergência,Particular,489.16
+2026-05-08,Emergência,Unimed,391.21
+2026-05-08,Internação,Amil,760.25
+2026-05-08,Internação,Bradesco Saúde,738.26
+2026-05-08,Internação,Particular,301.82
+2026-05-08,Pronto Atendimento,Amil,942.79
+2026-05-08,Pronto Atendimento,Bradesco Saúde,259.11
+2026-05-08,Pronto Atendimento,Particular,203.67
+2026-05-08,Pronto Atendimento,SulAmérica,1368.5
+2026-05-08,Pronto Atendimento,Unimed,628.57
+2026-05-09,Ambulatório,Amil,502.38
+2026-05-09,Ambulatório,Particular,493.56
+2026-05-09,Ambulatório,SulAmérica,229.38
+2026-05-09,Ambulatório,Unimed,178.1
+2026-05-09,Emergência,Amil,340.7
+2026-05-09,Emergência,Particular,971.59
+2026-05-09,Emergência,SulAmérica,547.33
+2026-05-09,Internação,Amil,286.78
+2026-05-09,Internação,Bradesco Saúde,399.13
+2026-05-09,Internação,Unimed,1784.3
+2026-05-09,Pronto Atendimento,Amil,199.35
+2026-05-09,Pronto Atendimento,Bradesco Saúde,696.4
+2026-05-09,Pronto Atendimento,Particular,494.45
+2026-05-09,Pronto Atendimento,Unimed,347.86
+2026-05-10,Ambulatório,Amil,223.34
+2026-05-10,Ambulatório,Bradesco Saúde,96.73
+2026-05-10,Ambulatório,Particular,221.79
+2026-05-10,Ambulatório,Unimed,287.44
+2026-05-10,Emergência,Amil,706.22
+2026-05-10,Emergência,Bradesco Saúde,1638.37
+2026-05-10,Emergência,SulAmérica,203.22
+2026-05-10,Emergência,Unimed,474.53
+2026-05-10,Internação,Amil,132.68
+2026-05-10,Internação,Bradesco Saúde,350.5
+2026-05-10,Internação,Particular,364.12
+2026-05-10,Internação,Unimed,805.73
+2026-05-10,Pronto Atendimento,Amil,1236.93
+2026-05-10,Pronto Atendimento,Bradesco Saúde,1249.71
+2026-05-10,Pronto Atendimento,SulAmérica,205.87
+2026-05-10,Pronto Atendimento,Unimed,754.0
+2026-05-11,Ambulatório,Amil,84.42
+2026-05-11,Ambulatório,Bradesco Saúde,517.76
+2026-05-11,Ambulatório,SulAmérica,247.76
+2026-05-11,Ambulatório,Unimed,1289.66
+2026-05-11,Emergência,Amil,375.92
+2026-05-11,Emergência,Bradesco Saúde,202.42
+2026-05-11,Emergência,Particular,184.36
+2026-05-11,Emergência,SulAmérica,1249.63
+2026-05-11,Emergência,Unimed,366.21
+2026-05-11,Internação,Bradesco Saúde,511.46
+2026-05-11,Internação,Particular,327.6
+2026-05-11,Internação,Unimed,253.54
+2026-05-11,Pronto Atendimento,Amil,863.93
+2026-05-11,Pronto Atendimento,Particular,186.71
+2026-05-11,Pronto Atendimento,SulAmérica,487.25
+2026-05-11,Pronto Atendimento,Unimed,910.29
+2026-05-12,Ambulatório,Amil,358.43
+2026-05-12,Ambulatório,Bradesco Saúde,115.77
+2026-05-12,Ambulatório,SulAmérica,1283.93
+2026-05-12,Emergência,Amil,233.1
+2026-05-12,Emergência,Particular,474.6
+2026-05-12,Emergência,Unimed,139.75
+2026-05-12,Internação,Bradesco Saúde,110.61
+2026-05-12,Internação,SulAmérica,231.24
+2026-05-12,Internação,Unimed,623.46
+2026-05-12,Pronto Atendimento,Amil,854.54
+2026-05-12,Pronto Atendimento,Particular,1431.97
+2026-05-12,Pronto Atendimento,SulAmérica,163.58
+2026-05-12,Pronto Atendimento,Unimed,218.96
+2026-05-13,Ambulatório,Amil,207.81
+2026-05-13,Ambulatório,Particular,127.25
+2026-05-13,Ambulatório,SulAmérica,195.42
+2026-05-13,Ambulatório,Unimed,612.79
+2026-05-13,Emergência,Bradesco Saúde,1033.59
+2026-05-13,Emergência,Particular,354.06
+2026-05-13,Emergência,SulAmérica,246.7
+2026-05-13,Internação,Amil,255.6
+2026-05-13,Internação,Bradesco Saúde,219.15
+2026-05-13,Internação,Unimed,652.0
+2026-05-13,Pronto Atendimento,Amil,783.35
+2026-05-13,Pronto Atendimento,Bradesco Saúde,188.37
+2026-05-13,Pronto Atendimento,Particular,510.55
+2026-05-13,Pronto Atendimento,SulAmérica,121.45
+2026-05-13,Pronto Atendimento,Unimed,306.34
+2026-05-14,Ambulatório,Bradesco Saúde,219.93
+2026-05-14,Ambulatório,SulAmérica,518.55
+2026-05-14,Ambulatório,Unimed,90.3
+2026-05-14,Emergência,Amil,417.37
+2026-05-14,Emergência,Bradesco Saúde,550.27
+2026-05-14,Emergência,Particular,613.64
+2026-05-14,Emergência,SulAmérica,361.02
+2026-05-14,Emergência,Unimed,651.55
+2026-05-14,Internação,Bradesco Saúde,400.08
+2026-05-14,Internação,Particular,700.25
+2026-05-14,Internação,SulAmérica,798.45
+2026-05-14,Pronto Atendimento,Amil,476.79
+2026-05-14,Pronto Atendimento,Bradesco Saúde,630.54
+2026-05-14,Pronto Atendimento,Particular,1641.18
+2026-05-15,Ambulatório,Bradesco Saúde,305.79
+2026-05-15,Ambulatório,SulAmérica,241.98
+2026-05-15,Emergência,Amil,805.96
+2026-05-15,Emergência,Bradesco Saúde,1452.46
+2026-05-15,Emergência,Particular,372.53
+2026-05-15,Emergência,Unimed,1148.58
+2026-05-15,Internação,Particular,243.9
+2026-05-15,Internação,Unimed,321.63
+2026-05-15,Pronto Atendimento,Amil,1238.68
+2026-05-15,Pronto Atendimento,SulAmérica,922.17
+2026-05-15,Pronto Atendimento,Unimed,775.01
+2026-05-16,Ambulatório,Amil,1171.27
+2026-05-16,Ambulatório,Bradesco Saúde,242.99
+2026-05-16,Ambulatório,Particular,180.55
+2026-05-16,Ambulatório,Unimed,119.65
+2026-05-16,Emergência,Amil,727.23
+2026-05-16,Emergência,Bradesco Saúde,221.91
+2026-05-16,Emergência,Particular,261.9
+2026-05-16,Emergência,Unimed,1126.01
+2026-05-16,Internação,SulAmérica,860.15
+2026-05-16,Internação,Unimed,271.4
+2026-05-16,Pronto Atendimento,Amil,1025.01
+2026-05-16,Pronto Atendimento,Bradesco Saúde,432.0
+2026-05-16,Pronto Atendimento,SulAmérica,1207.18
+2026-05-16,Pronto Atendimento,Unimed,369.32
+2026-05-17,Ambulatório,Amil,192.51
+2026-05-17,Ambulatório,Bradesco Saúde,222.3
+2026-05-17,Ambulatório,Particular,391.46
+2026-05-17,Ambulatório,Unimed,710.89
+2026-05-17,Emergência,Amil,704.55
+2026-05-17,Emergência,Bradesco Saúde,306.76
+2026-05-17,Emergência,Particular,1577.32
+2026-05-17,Emergência,SulAmérica,458.26
+2026-05-17,Emergência,Unimed,136.22
+2026-05-17,Internação,Particular,431.15
+2026-05-17,Internação,SulAmérica,209.32
+2026-05-17,Internação,Unimed,212.44
+2026-05-17,Pronto Atendimento,Amil,678.37
+2026-05-17,Pronto Atendimento,Bradesco Saúde,935.84
+2026-05-17,Pronto Atendimento,Particular,152.79
+2026-05-17,Pronto Atendimento,SulAmérica,1011.51
+2026-05-17,Pronto Atendimento,Unimed,1041.85
+2026-05-18,Ambulatório,Amil,244.99
+2026-05-18,Ambulatório,Particular,828.94
+2026-05-18,Ambulatório,SulAmérica,355.79
+2026-05-18,Ambulatório,Unimed,119.3
+2026-05-18,Emergência,Bradesco Saúde,574.92
+2026-05-18,Emergência,Unimed,96.93
+2026-05-18,Internação,Amil,256.84
+2026-05-18,Internação,Bradesco Saúde,494.75
+2026-05-18,Internação,Unimed,175.83
+2026-05-18,Pronto Atendimento,Amil,653.63
+2026-05-18,Pronto Atendimento,Bradesco Saúde,320.23
+2026-05-18,Pronto Atendimento,Particular,925.37
+2026-05-18,Pronto Atendimento,SulAmérica,600.11
+2026-05-18,Pronto Atendimento,Unimed,1047.49
+2026-05-19,Ambulatório,Amil,454.52
+2026-05-19,Ambulatório,Particular,174.02
+2026-05-19,Ambulatório,SulAmérica,186.97
+2026-05-19,Ambulatório,Unimed,834.58
+2026-05-19,Emergência,Bradesco Saúde,982.67
+2026-05-19,Emergência,Particular,634.65
+2026-05-19,Emergência,Unimed,306.57
+2026-05-19,Internação,Particular,865.31
+2026-05-19,Internação,Unimed,482.96
+2026-05-19,Pronto Atendimento,Amil,416.58
+2026-05-19,Pronto Atendimento,Bradesco Saúde,112.34
+2026-05-19,Pronto Atendimento,Particular,952.61
+2026-05-19,Pronto Atendimento,Unimed,427.09
+2026-05-20,Ambulatório,Bradesco Saúde,146.77
+2026-05-20,Ambulatório,SulAmérica,153.52
+2026-05-20,Emergência,Amil,463.39
+2026-05-20,Emergência,Unimed,1483.24
+2026-05-20,Internação,Particular,314.13
+2026-05-20,Internação,SulAmérica,291.72
+2026-05-20,Internação,Unimed,418.86
+2026-05-20,Pronto Atendimento,Bradesco Saúde,682.58
+2026-05-20,Pronto Atendimento,Particular,203.16
+2026-05-20,Pronto Atendimento,SulAmérica,723.7
+2026-05-20,Pronto Atendimento,Unimed,1533.36
+2026-05-21,Ambulatório,Amil,393.89
+2026-05-21,Ambulatório,Particular,362.1
+2026-05-21,Ambulatório,SulAmérica,384.94
+2026-05-21,Ambulatório,Unimed,537.4
+2026-05-21,Emergência,Amil,300.01
+2026-05-21,Emergência,Bradesco Saúde,283.84
+2026-05-21,Emergência,Particular,307.43
+2026-05-21,Emergência,SulAmérica,1113.98
+2026-05-21,Emergência,Unimed,225.9
+2026-05-21,Internação,Amil,403.86
+2026-05-21,Internação,Bradesco Saúde,288.71
+2026-05-21,Internação,Particular,925.19
+2026-05-21,Pronto Atendimento,Amil,371.29
+2026-05-21,Pronto Atendimento,Bradesco Saúde,2013.83
+2026-05-21,Pronto Atendimento,Particular,782.09
+2026-05-21,Pronto Atendimento,SulAmérica,103.06
+2026-05-21,Pronto Atendimento,Unimed,926.58
+2026-05-22,Ambulatório,Bradesco Saúde,89.32
+2026-05-22,Ambulatório,SulAmérica,109.75
+2026-05-22,Emergência,Amil,204.12
+2026-05-22,Emergência,Bradesco Saúde,252.25
+2026-05-22,Emergência,Particular,967.58
+2026-05-22,Emergência,SulAmérica,328.27
+2026-05-22,Internação,Bradesco Saúde,346.82
+2026-05-22,Internação,Unimed,776.91
+2026-05-22,Pronto Atendimento,Amil,268.22
+2026-05-22,Pronto Atendimento,Bradesco Saúde,266.63
+2026-05-22,Pronto Atendimento,SulAmérica,1212.86
+2026-05-22,Pronto Atendimento,Unimed,515.42
+2026-05-23,Ambulatório,Amil,170.37
+2026-05-23,Ambulatório,Bradesco Saúde,137.84
+2026-05-23,Ambulatório,Particular,332.77
+2026-05-23,Ambulatório,Unimed,910.05
+2026-05-23,Emergência,Bradesco Saúde,512.72
+2026-05-23,Emergência,Particular,1639.16
+2026-05-23,Emergência,SulAmérica,1133.84
+2026-05-23,Emergência,Unimed,284.04
+2026-05-23,Internação,Amil,664.9
+2026-05-23,Internação,SulAmérica,1504.44
+2026-05-23,Internação,Unimed,248.04
+2026-05-23,Pronto Atendimento,Amil,381.14
+2026-05-23,Pronto Atendimento,Bradesco Saúde,257.38
+2026-05-23,Pronto Atendimento,Particular,1675.81
+2026-05-23,Pronto Atendimento,SulAmérica,303.32
+2026-05-23,Pronto Atendimento,Unimed,524.59
+2026-05-24,Ambulatório,Bradesco Saúde,256.33
+2026-05-24,Ambulatório,Particular,1253.43
+2026-05-24,Emergência,Unimed,1255.83
+2026-05-24,Internação,Bradesco Saúde,783.02
+2026-05-24,Internação,Particular,791.62
+2026-05-24,Internação,SulAmérica,1962.18
+2026-05-24,Internação,Unimed,517.36
+2026-05-24,Pronto Atendimento,Amil,226.22
+2026-05-24,Pronto Atendimento,Particular,442.17
+2026-05-24,Pronto Atendimento,SulAmérica,233.65
+2026-05-24,Pronto Atendimento,Unimed,1716.37
+2026-05-25,Ambulatório,Bradesco Saúde,172.24
+2026-05-25,Ambulatório,Particular,347.55
+2026-05-25,Ambulatório,SulAmérica,354.46
+2026-05-25,Ambulatório,Unimed,141.91
+2026-05-25,Emergência,Amil,289.67
+2026-05-25,Emergência,Bradesco Saúde,109.93
+2026-05-25,Emergência,SulAmérica,1040.38
+2026-05-25,Emergência,Unimed,228.5
+2026-05-25,Internação,Amil,359.8
+2026-05-25,Internação,SulAmérica,748.28
+2026-05-25,Internação,Unimed,407.84
+2026-05-25,Pronto Atendimento,Amil,2107.45
+2026-05-25,Pronto Atendimento,Bradesco Saúde,2193.04
+2026-05-25,Pronto Atendimento,Particular,597.71
+2026-05-25,Pronto Atendimento,SulAmérica,733.43
+2026-05-25,Pronto Atendimento,Unimed,1350.35
+2026-05-26,Ambulatório,Particular,511.96
+2026-05-26,Ambulatório,Unimed,1526.24
+2026-05-26,Emergência,Amil,571.17
+2026-05-26,Emergência,Bradesco Saúde,673.57
+2026-05-26,Emergência,Particular,710.86
+2026-05-26,Emergência,Unimed,432.18
+2026-05-26,Internação,Amil,691.71
+2026-05-26,Internação,Bradesco Saúde,885.79
+2026-05-26,Internação,Particular,297.06
+2026-05-26,Pronto Atendimento,Amil,266.68
+2026-05-26,Pronto Atendimento,Bradesco Saúde,773.99
+2026-05-26,Pronto Atendimento,Particular,348.2
+2026-05-26,Pronto Atendimento,SulAmérica,273.27
+2026-05-26,Pronto Atendimento,Unimed,501.93
+2026-05-27,Ambulatório,Bradesco Saúde,81.82
+2026-05-27,Ambulatório,Particular,607.65
+2026-05-27,Ambulatório,SulAmérica,153.77
+2026-05-27,Ambulatório,Unimed,592.45
+2026-05-27,Emergência,Amil,296.28
+2026-05-27,Emergência,Bradesco Saúde,443.62
+2026-05-27,Emergência,Particular,284.47
+2026-05-27,Emergência,Unimed,1802.55
+2026-05-27,Internação,Bradesco Saúde,623.04
+2026-05-27,Internação,Particular,1187.11
+2026-05-27,Internação,SulAmérica,471.38
+2026-05-27,Internação,Unimed,292.54
+2026-05-27,Pronto Atendimento,Amil,739.15
+2026-05-27,Pronto Atendimento,Bradesco Saúde,142.64
+2026-05-27,Pronto Atendimento,Particular,708.87
+2026-05-27,Pronto Atendimento,Unimed,1615.28
+2026-05-28,Ambulatório,Particular,208.58
+2026-05-28,Ambulatório,SulAmérica,211.35
+2026-05-28,Ambulatório,Unimed,119.43
+2026-05-28,Emergência,Amil,254.72
+2026-05-28,Emergência,Bradesco Saúde,972.46
+2026-05-28,Emergência,Particular,1049.65
+2026-05-28,Emergência,SulAmérica,263.14
+2026-05-28,Emergência,Unimed,1531.52
+2026-05-28,Internação,Amil,723.94
+2026-05-28,Internação,Bradesco Saúde,1083.43
+2026-05-28,Internação,Particular,222.23
+2026-05-28,Internação,SulAmérica,318.8
+2026-05-28,Internação,Unimed,807.08
+2026-05-28,Pronto Atendimento,Amil,645.81
+2026-05-28,Pronto Atendimento,Bradesco Saúde,348.64
+2026-05-28,Pronto Atendimento,Particular,199.85
+2026-05-28,Pronto Atendimento,SulAmérica,127.01
+2026-05-28,Pronto Atendimento,Unimed,1094.43
+2026-05-29,Ambulatório,Amil,208.96
+2026-05-29,Ambulatório,Bradesco Saúde,209.08
+2026-05-29,Ambulatório,Particular,128.33
+2026-05-29,Ambulatório,Unimed,319.68
+2026-05-29,Emergência,Bradesco Saúde,993.29
+2026-05-29,Emergência,Particular,324.61
+2026-05-29,Emergência,SulAmérica,665.1
+2026-05-29,Emergência,Unimed,207.23
+2026-05-29,Internação,Bradesco Saúde,1395.7
+2026-05-29,Internação,Particular,389.0
+2026-05-29,Internação,SulAmérica,441.76
+2026-05-29,Internação,Unimed,2086.03
+2026-05-29,Pronto Atendimento,Amil,574.73
+2026-05-29,Pronto Atendimento,Bradesco Saúde,1711.68
+2026-05-29,Pronto Atendimento,Particular,726.31
+2026-05-29,Pronto Atendimento,Unimed,2113.17
+2026-05-30,Ambulatório,Amil,107.23
+2026-05-30,Ambulatório,Bradesco Saúde,358.66
+2026-05-30,Ambulatório,SulAmérica,305.4
+2026-05-30,Ambulatório,Unimed,604.25
+2026-05-30,Emergência,Bradesco Saúde,613.62
+2026-05-30,Emergência,Particular,254.23
+2026-05-30,Emergência,SulAmérica,674.38
+2026-05-30,Emergência,Unimed,586.18
+2026-05-30,Internação,Bradesco Saúde,428.34
+2026-05-30,Internação,SulAmérica,442.82
+2026-05-30,Internação,Unimed,452.7
+2026-05-30,Pronto Atendimento,Amil,530.77
+2026-05-30,Pronto Atendimento,Particular,151.95
+2026-05-30,Pronto Atendimento,Unimed,2375.68
+2026-05-31,Ambulatório,Bradesco Saúde,883.15
+2026-05-31,Emergência,Amil,264.15
+2026-05-31,Emergência,Bradesco Saúde,539.64
+2026-05-31,Emergência,Particular,595.04
+2026-05-31,Emergência,SulAmérica,187.08
+2026-05-31,Emergência,Unimed,822.6
+2026-05-31,Internação,Amil,559.54
+2026-05-31,Internação,Bradesco Saúde,339.89
+2026-05-31,Internação,Particular,1607.24
+2026-05-31,Internação,SulAmérica,2030.5
+2026-05-31,Internação,Unimed,336.76
+2026-05-31,Pronto Atendimento,Amil,261.67
+2026-05-31,Pronto Atendimento,Bradesco Saúde,512.55
+2026-05-31,Pronto Atendimento,Particular,511.78
+2026-05-31,Pronto Atendimento,SulAmérica,816.56
+2026-05-31,Pronto Atendimento,Unimed,1002.99
+2026-06-01,Ambulatório,Bradesco Saúde,1107.14
+2026-06-01,Ambulatório,Particular,216.12
+2026-06-01,Ambulatório,SulAmérica,402.75
+2026-06-01,Ambulatório,Unimed,392.7
+2026-06-01,Emergência,Amil,254.65
+2026-06-01,Emergência,Bradesco Saúde,577.01
+2026-06-01,Emergência,Particular,871.19
+2026-06-01,Emergência,SulAmérica,122.62
+2026-06-01,Emergência,Unimed,1553.94
+2026-06-01,Internação,Amil,211.4
+2026-06-01,Internação,Particular,582.12
+2026-06-01,Internação,Unimed,317.43
+2026-06-01,Pronto Atendimento,Amil,92.23
+2026-06-01,Pronto Atendimento,Bradesco Saúde,306.39
+2026-06-01,Pronto Atendimento,Particular,234.0
+2026-06-01,Pronto Atendimento,SulAmérica,198.17
+2026-06-01,Pronto Atendimento,Unimed,344.21
+2026-06-02,Ambulatório,Amil,503.09
+2026-06-02,Ambulatório,Particular,491.76
+2026-06-02,Ambulatório,SulAmérica,166.08
+2026-06-02,Ambulatório,Unimed,281.08
+2026-06-02,Emergência,Amil,319.65
+2026-06-02,Emergência,Bradesco Saúde,618.48
+2026-06-02,Emergência,Particular,690.33
+2026-06-02,Emergência,Unimed,272.42
+2026-06-02,Internação,Bradesco Saúde,804.02
+2026-06-02,Internação,Particular,1022.51
+2026-06-02,Pronto Atendimento,Amil,93.1
+2026-06-02,Pronto Atendimento,Bradesco Saúde,835.78
+2026-06-02,Pronto Atendimento,Particular,763.03
+2026-06-02,Pronto Atendimento,SulAmérica,220.22
+2026-06-02,Pronto Atendimento,Unimed,595.25
+2026-06-03,Ambulatório,Amil,321.83
+2026-06-03,Ambulatório,Bradesco Saúde,198.41
+2026-06-03,Ambulatório,Particular,215.9
+2026-06-03,Ambulatório,SulAmérica,274.82
+2026-06-03,Ambulatório,Unimed,574.49
+2026-06-03,Emergência,Amil,885.38
+2026-06-03,Emergência,Bradesco Saúde,312.08
+2026-06-03,Emergência,Particular,266.9
+2026-06-03,Emergência,Unimed,524.37
+2026-06-03,Internação,Amil,661.64
+2026-06-03,Internação,Bradesco Saúde,447.94
+2026-06-03,Internação,Particular,514.45
+2026-06-03,Internação,SulAmérica,344.0
+2026-06-03,Internação,Unimed,627.89
+2026-06-03,Pronto Atendimento,Amil,421.08
+2026-06-03,Pronto Atendimento,Bradesco Saúde,406.53
+2026-06-03,Pronto Atendimento,Particular,379.65
+2026-06-03,Pronto Atendimento,SulAmérica,383.82
+2026-06-03,Pronto Atendimento,Unimed,1175.42
+2026-06-04,Ambulatório,Amil,426.4
+2026-06-04,Ambulatório,SulAmérica,280.88
+2026-06-04,Emergência,Bradesco Saúde,401.96
+2026-06-04,Emergência,SulAmérica,299.12
+2026-06-04,Emergência,Unimed,1112.85
+2026-06-04,Internação,Bradesco Saúde,172.06
+2026-06-04,Internação,Unimed,115.77
+2026-06-04,Pronto Atendimento,Amil,864.58
+2026-06-04,Pronto Atendimento,Bradesco Saúde,676.59
+2026-06-04,Pronto Atendimento,Particular,1309.9
+2026-06-04,Pronto Atendimento,SulAmérica,433.58
+2026-06-04,Pronto Atendimento,Unimed,1011.38
+2026-06-05,Ambulatório,Amil,174.2
+2026-06-05,Ambulatório,Particular,212.53
+2026-06-05,Ambulatório,SulAmérica,431.27
+2026-06-05,Emergência,Amil,2080.01
+2026-06-05,Emergência,Bradesco Saúde,176.86
+2026-06-05,Emergência,Particular,139.05
+2026-06-05,Emergência,Unimed,347.0
+2026-06-05,Internação,Amil,251.82
+2026-06-05,Internação,Bradesco Saúde,408.04
+2026-06-05,Internação,Unimed,2403.72
+2026-06-05,Pronto Atendimento,Amil,1034.59
+2026-06-05,Pronto Atendimento,Bradesco Saúde,231.27
+2026-06-05,Pronto Atendimento,Particular,1528.18
+2026-06-05,Pronto Atendimento,SulAmérica,544.68
+2026-06-05,Pronto Atendimento,Unimed,910.29
+2026-06-06,Ambulatório,Amil,989.57
+2026-06-06,Ambulatório,Unimed,605.94
+2026-06-06,Emergência,Bradesco Saúde,190.13
+2026-06-06,Emergência,SulAmérica,326.63
+2026-06-06,Emergência,Unimed,185.64
+2026-06-06,Internação,Amil,597.86
+2026-06-06,Internação,Bradesco Saúde,370.23
+2026-06-06,Internação,Particular,168.03
+2026-06-06,Internação,Unimed,622.76
+2026-06-06,Pronto Atendimento,Amil,692.05
+2026-06-06,Pronto Atendimento,Bradesco Saúde,2338.41
+2026-06-06,Pronto Atendimento,Particular,457.06
+2026-06-06,Pronto Atendimento,SulAmérica,502.41
+2026-06-06,Pronto Atendimento,Unimed,325.99
+2026-06-07,Ambulatório,Bradesco Saúde,691.27
+2026-06-07,Ambulatório,Particular,197.45
+2026-06-07,Ambulatório,SulAmérica,477.16
+2026-06-07,Ambulatório,Unimed,245.06
+2026-06-07,Emergência,Amil,835.14
+2026-06-07,Emergência,Bradesco Saúde,623.94
+2026-06-07,Emergência,SulAmérica,488.52
+2026-06-07,Emergência,Unimed,158.72
+2026-06-07,Internação,Amil,522.44
+2026-06-07,Internação,Bradesco Saúde,615.48
+2026-06-07,Internação,Particular,664.78
+2026-06-07,Internação,SulAmérica,142.64
+2026-06-07,Internação,Unimed,1354.59
+2026-06-07,Pronto Atendimento,Amil,71.4
+2026-06-07,Pronto Atendimento,Bradesco Saúde,1002.34
+2026-06-07,Pronto Atendimento,Particular,626.25
+2026-06-07,Pronto Atendimento,Unimed,1371.53
+2026-06-08,Ambulatório,Amil,283.74
+2026-06-08,Ambulatório,Particular,248.75
+2026-06-08,Ambulatório,SulAmérica,437.99
+2026-06-08,Ambulatório,Unimed,1194.94
+2026-06-08,Emergência,Particular,264.75
+2026-06-08,Internação,Amil,554.76
+2026-06-08,Internação,Bradesco Saúde,663.89
+2026-06-08,Internação,SulAmérica,221.55
+2026-06-08,Internação,Unimed,236.25
+2026-06-08,Pronto Atendimento,Amil,169.14
+2026-06-08,Pronto Atendimento,Bradesco Saúde,342.76
+2026-06-08,Pronto Atendimento,SulAmérica,212.19
+2026-06-08,Pronto Atendimento,Unimed,516.93
+2026-06-09,Ambulatório,Amil,265.18
+2026-06-09,Ambulatório,Bradesco Saúde,138.19
+2026-06-09,Ambulatório,Particular,477.41
+2026-06-09,Ambulatório,Unimed,323.06
+2026-06-09,Emergência,Amil,735.3
+2026-06-09,Emergência,Bradesco Saúde,1161.3
+2026-06-09,Emergência,Particular,448.46
+2026-06-09,Emergência,Unimed,528.98
+2026-06-09,Internação,Bradesco Saúde,1316.49
+2026-06-09,Internação,Particular,763.01
+2026-06-09,Internação,Unimed,1345.43
+2026-06-09,Pronto Atendimento,Amil,1424.5
+2026-06-09,Pronto Atendimento,Bradesco Saúde,104.31
+2026-06-09,Pronto Atendimento,Particular,590.4
+2026-06-09,Pronto Atendimento,Unimed,465.86
+2026-06-10,Ambulatório,Amil,138.53
+2026-06-10,Ambulatório,Bradesco Saúde,203.23
+2026-06-10,Ambulatório,Particular,222.9
+2026-06-10,Ambulatório,SulAmérica,136.35
+2026-06-10,Ambulatório,Unimed,786.42
+2026-06-10,Emergência,Amil,577.37
+2026-06-10,Emergência,Bradesco Saúde,232.32
+2026-06-10,Emergência,Particular,388.53
+2026-06-10,Emergência,SulAmérica,135.42
+2026-06-10,Emergência,Unimed,721.54
+2026-06-10,Internação,Amil,1414.1
+2026-06-10,Internação,Bradesco Saúde,467.16
+2026-06-10,Internação,Particular,244.4
+2026-06-10,Internação,SulAmérica,406.86
+2026-06-10,Internação,Unimed,341.44
+2026-06-10,Pronto Atendimento,Amil,868.73
+2026-06-10,Pronto Atendimento,Bradesco Saúde,113.22
+2026-06-10,Pronto Atendimento,Particular,374.88
+2026-06-10,Pronto Atendimento,SulAmérica,512.27
+2026-06-10,Pronto Atendimento,Unimed,951.07
+2026-06-11,Ambulatório,Amil,159.6
+2026-06-11,Ambulatório,Bradesco Saúde,70.42
+2026-06-11,Ambulatório,SulAmérica,186.6
+2026-06-11,Ambulatório,Unimed,408.51
+2026-06-11,Emergência,Amil,327.93
+2026-06-11,Emergência,Bradesco Saúde,625.0
+2026-06-11,Emergência,Particular,192.56
+2026-06-11,Emergência,Unimed,954.86
+2026-06-11,Internação,Amil,943.88
+2026-06-11,Internação,Bradesco Saúde,301.74
+2026-06-11,Internação,Particular,1043.27
+2026-06-11,Internação,Unimed,1263.51
+2026-06-11,Pronto Atendimento,Amil,387.32
+2026-06-11,Pronto Atendimento,Bradesco Saúde,605.28
+2026-06-11,Pronto Atendimento,SulAmérica,148.72
+2026-06-11,Pronto Atendimento,Unimed,513.9
+2026-06-12,Ambulatório,Amil,223.74
+2026-06-12,Ambulatório,Bradesco Saúde,396.33
+2026-06-12,Ambulatório,Particular,742.24
+2026-06-12,Ambulatório,SulAmérica,115.77
+2026-06-12,Ambulatório,Unimed,376.94
+2026-06-12,Emergência,Amil,589.82
+2026-06-12,Emergência,Bradesco Saúde,758.3
+2026-06-12,Emergência,SulAmérica,333.7
+2026-06-12,Emergência,Unimed,627.87
+2026-06-12,Internação,Amil,444.73
+2026-06-12,Internação,Bradesco Saúde,704.39
+2026-06-12,Internação,Particular,512.62
+2026-06-12,Internação,Unimed,759.84
+2026-06-12,Pronto Atendimento,Amil,132.88
+2026-06-12,Pronto Atendimento,Bradesco Saúde,144.63
+2026-06-12,Pronto Atendimento,Particular,188.82
+2026-06-12,Pronto Atendimento,SulAmérica,1121.45
+2026-06-12,Pronto Atendimento,Unimed,158.52
+2026-06-13,Ambulatório,Amil,122.91
+2026-06-13,Ambulatório,Particular,326.17
+2026-06-13,Ambulatório,SulAmérica,372.7
+2026-06-13,Ambulatório,Unimed,208.92
+2026-06-13,Emergência,Amil,543.31
+2026-06-13,Emergência,Bradesco Saúde,1439.14
+2026-06-13,Emergência,Particular,777.24
+2026-06-13,Emergência,Unimed,592.07
+2026-06-13,Internação,Amil,278.34
+2026-06-13,Internação,Particular,269.96
+2026-06-13,Pronto Atendimento,Amil,1162.69
+2026-06-13,Pronto Atendimento,Bradesco Saúde,472.59
+2026-06-13,Pronto Atendimento,Particular,1347.84
+2026-06-13,Pronto Atendimento,SulAmérica,352.32
+2026-06-13,Pronto Atendimento,Unimed,612.56
+2026-06-14,Ambulatório,Amil,219.04
+2026-06-14,Ambulatório,SulAmérica,169.36
+2026-06-14,Ambulatório,Unimed,605.99
+2026-06-14,Emergência,Amil,674.11
+2026-06-14,Emergência,Bradesco Saúde,266.56
+2026-06-14,Emergência,SulAmérica,736.8
+2026-06-14,Emergência,Unimed,743.62
+2026-06-14,Internação,Bradesco Saúde,230.59
+2026-06-14,Internação,Particular,368.98
+2026-06-14,Internação,Unimed,372.26
+2026-06-14,Pronto Atendimento,Amil,276.74
+2026-06-14,Pronto Atendimento,Particular,1107.09
+2026-06-14,Pronto Atendimento,SulAmérica,151.14
+2026-06-14,Pronto Atendimento,Unimed,1559.21
+2026-06-15,Ambulatório,Amil,398.53
+2026-06-15,Ambulatório,Bradesco Saúde,163.21
+2026-06-15,Ambulatório,SulAmérica,926.35
+2026-06-15,Ambulatório,Unimed,1051.43
+2026-06-15,Emergência,Bradesco Saúde,272.48
+2026-06-15,Emergência,SulAmérica,1775.02
+2026-06-15,Emergência,Unimed,391.58
+2026-06-15,Internação,Amil,295.5
+2026-06-15,Internação,Bradesco Saúde,686.55
+2026-06-15,Internação,SulAmérica,300.74
+2026-06-15,Pronto Atendimento,Amil,505.07
+2026-06-15,Pronto Atendimento,Bradesco Saúde,1193.86
+2026-06-15,Pronto Atendimento,Particular,1323.2
+2026-06-15,Pronto Atendimento,SulAmérica,520.26
+2026-06-15,Pronto Atendimento,Unimed,404.08
+2026-06-16,Ambulatório,Amil,117.83
+2026-06-16,Ambulatório,Bradesco Saúde,101.56
+2026-06-16,Ambulatório,SulAmérica,244.86
+2026-06-16,Ambulatório,Unimed,1716.9
+2026-06-16,Emergência,Amil,574.6
+2026-06-16,Emergência,Unimed,731.17
+2026-06-16,Internação,Bradesco Saúde,359.01
+2026-06-16,Internação,Particular,491.38
+2026-06-16,Internação,SulAmérica,181.14
+2026-06-16,Pronto Atendimento,Amil,135.28
+2026-06-16,Pronto Atendimento,Bradesco Saúde,370.15
+2026-06-16,Pronto Atendimento,Particular,395.06
+2026-06-16,Pronto Atendimento,SulAmérica,393.45
+2026-06-16,Pronto Atendimento,Unimed,160.38
+2026-06-17,Ambulatório,Amil,1365.33
+2026-06-17,Ambulatório,Bradesco Saúde,340.65
+2026-06-17,Ambulatório,Particular,261.6
+2026-06-17,Ambulatório,Unimed,828.23
+2026-06-17,Emergência,Amil,310.32
+2026-06-17,Emergência,Bradesco Saúde,1009.72
+2026-06-17,Emergência,SulAmérica,192.54
+2026-06-17,Emergência,Unimed,1500.82
+2026-06-17,Internação,Unimed,1167.14
+2026-06-17,Pronto Atendimento,Amil,121.78
+2026-06-17,Pronto Atendimento,Bradesco Saúde,644.2
+2026-06-17,Pronto Atendimento,Particular,109.48
+2026-06-17,Pronto Atendimento,SulAmérica,1353.64
+2026-06-17,Pronto Atendimento,Unimed,1540.53
+2026-06-18,Ambulatório,Amil,185.73
+2026-06-18,Ambulatório,Bradesco Saúde,262.74
+2026-06-18,Ambulatório,Particular,199.82
+2026-06-18,Ambulatório,SulAmérica,1003.58
+2026-06-18,Ambulatório,Unimed,141.27
+2026-06-18,Emergência,Amil,373.38
+2026-06-18,Emergência,Bradesco Saúde,1489.21
+2026-06-18,Emergência,SulAmérica,810.53
+2026-06-18,Internação,Amil,285.93
+2026-06-18,Internação,Unimed,416.35
+2026-06-18,Pronto Atendimento,Amil,604.55
+2026-06-18,Pronto Atendimento,Bradesco Saúde,1792.34
+2026-06-18,Pronto Atendimento,Particular,839.73
+2026-06-18,Pronto Atendimento,SulAmérica,374.78
+2026-06-18,Pronto Atendimento,Unimed,1339.87
+2026-06-19,Ambulatório,Bradesco Saúde,1561.88
+2026-06-19,Ambulatório,Particular,274.92
+2026-06-19,Ambulatório,SulAmérica,343.8
+2026-06-19,Emergência,Amil,121.69
+2026-06-19,Emergência,Bradesco Saúde,1155.18
+2026-06-19,Emergência,Particular,200.58
+2026-06-19,Emergência,Unimed,160.99
+2026-06-19,Internação,Particular,284.53
+2026-06-19,Internação,SulAmérica,320.61
+2026-06-19,Internação,Unimed,232.96
+2026-06-19,Pronto Atendimento,Amil,497.42
+2026-06-19,Pronto Atendimento,Bradesco Saúde,529.64
+2026-06-19,Pronto Atendimento,Particular,251.04
+2026-06-19,Pronto Atendimento,SulAmérica,504.62
+2026-06-19,Pronto Atendimento,Unimed,1083.86
+2026-06-20,Ambulatório,Amil,880.0
+2026-06-20,Ambulatório,Particular,130.24
+2026-06-20,Ambulatório,SulAmérica,178.95
+2026-06-20,Ambulatório,Unimed,198.82
+2026-06-20,Emergência,Particular,742.31
+2026-06-20,Emergência,SulAmérica,653.82
+2026-06-20,Emergência,Unimed,1515.54
+2026-06-20,Internação,Particular,724.54
+2026-06-20,Pronto Atendimento,Amil,452.76
+2026-06-20,Pronto Atendimento,Bradesco Saúde,182.8
+2026-06-20,Pronto Atendimento,Particular,313.27
+2026-06-20,Pronto Atendimento,SulAmérica,267.45
+2026-06-20,Pronto Atendimento,Unimed,1616.13
+2026-06-21,Ambulatório,Amil,1257.66
+2026-06-21,Ambulatório,Bradesco Saúde,426.71
+2026-06-21,Ambulatório,Particular,556.81
+2026-06-21,Ambulatório,SulAmérica,114.22
+2026-06-21,Ambulatório,Unimed,203.0
+2026-06-21,Emergência,Amil,281.6
+2026-06-21,Emergência,Bradesco Saúde,1708.94
+2026-06-21,Internação,Bradesco Saúde,167.66
+2026-06-21,Internação,Particular,218.67
+2026-06-21,Internação,Unimed,415.65
+2026-06-21,Pronto Atendimento,Amil,223.51
+2026-06-21,Pronto Atendimento,Bradesco Saúde,523.53
+2026-06-21,Pronto Atendimento,Particular,130.04
+2026-06-21,Pronto Atendimento,SulAmérica,486.52
+2026-06-21,Pronto Atendimento,Unimed,993.27
+2026-06-22,Ambulatório,Bradesco Saúde,76.41
+2026-06-22,Ambulatório,Particular,348.19
+2026-06-22,Ambulatório,SulAmérica,194.58
+2026-06-22,Ambulatório,Unimed,458.2
+2026-06-22,Emergência,Bradesco Saúde,527.55
+2026-06-22,Emergência,Particular,189.28
+2026-06-22,Emergência,SulAmérica,492.5
+2026-06-22,Emergência,Unimed,95.77
+2026-06-22,Internação,Particular,260.01
+2026-06-22,Internação,SulAmérica,196.58
+2026-06-22,Internação,Unimed,1071.46
+2026-06-22,Pronto Atendimento,Amil,486.84
+2026-06-22,Pronto Atendimento,Bradesco Saúde,554.14
+2026-06-22,Pronto Atendimento,Particular,417.78
+2026-06-22,Pronto Atendimento,SulAmérica,388.26
+2026-06-22,Pronto Atendimento,Unimed,2151.37
+2026-06-23,Ambulatório,Bradesco Saúde,208.03
+2026-06-23,Ambulatório,SulAmérica,144.33
+2026-06-23,Emergência,Amil,97.65
+2026-06-23,Emergência,Unimed,190.43
+2026-06-23,Internação,Amil,755.16
+2026-06-23,Internação,Bradesco Saúde,1550.58
+2026-06-23,Internação,SulAmérica,192.45
+2026-06-23,Internação,Unimed,2321.56
+2026-06-23,Pronto Atendimento,Amil,199.93
+2026-06-23,Pronto Atendimento,Bradesco Saúde,567.75
+2026-06-23,Pronto Atendimento,SulAmérica,860.74
+2026-06-23,Pronto Atendimento,Unimed,155.26
+2026-06-24,Ambulatório,Amil,115.39
+2026-06-24,Ambulatório,Unimed,380.52
+2026-06-24,Emergência,Bradesco Saúde,297.16
+2026-06-24,Emergência,SulAmérica,461.34
+2026-06-24,Emergência,Unimed,1376.51
+2026-06-24,Internação,Amil,989.44
+2026-06-24,Internação,Bradesco Saúde,229.27
+2026-06-24,Internação,SulAmérica,656.86
+2026-06-24,Pronto Atendimento,Amil,2114.7
+2026-06-24,Pronto Atendimento,Bradesco Saúde,178.4
+2026-06-24,Pronto Atendimento,Particular,778.41
+2026-06-24,Pronto Atendimento,Unimed,763.83
+2026-06-25,Ambulatório,Amil,248.43
+2026-06-25,Ambulatório,Bradesco Saúde,398.44
+2026-06-25,Emergência,Amil,504.44
+2026-06-25,Emergência,Bradesco Saúde,584.6
+2026-06-25,Emergência,Particular,324.58
+2026-06-25,Emergência,Unimed,933.66
+2026-06-25,Internação,Bradesco Saúde,987.16
+2026-06-25,Pronto Atendimento,Amil,803.16
+2026-06-25,Pronto Atendimento,Bradesco Saúde,1458.08
+2026-06-25,Pronto Atendimento,Particular,786.18
+2026-06-25,Pronto Atendimento,SulAmérica,600.01
+2026-06-25,Pronto Atendimento,Unimed,572.49
+2026-06-26,Ambulatório,Unimed,1185.57
+2026-06-26,Emergência,Amil,508.98
+2026-06-26,Emergência,Particular,143.71
+2026-06-26,Emergência,SulAmérica,350.58
+2026-06-26,Internação,Amil,498.26
+2026-06-26,Internação,Bradesco Saúde,233.37
+2026-06-26,Internação,Particular,802.14
+2026-06-26,Pronto Atendimento,Amil,118.02
+2026-06-26,Pronto Atendimento,Bradesco Saúde,76.15
+2026-06-26,Pronto Atendimento,Particular,661.29
+2026-06-26,Pronto Atendimento,SulAmérica,557.13
+2026-06-26,Pronto Atendimento,Unimed,2703.52
+2026-06-27,Ambulatório,Amil,554.2
+2026-06-27,Ambulatório,Bradesco Saúde,179.08
+2026-06-27,Ambulatório,Particular,782.71
+2026-06-27,Ambulatório,SulAmérica,358.44
+2026-06-27,Ambulatório,Unimed,108.26
+2026-06-27,Emergência,Amil,371.59
+2026-06-27,Emergência,Bradesco Saúde,470.85
+2026-06-27,Emergência,SulAmérica,247.33
+2026-06-27,Emergência,Unimed,759.23
+2026-06-27,Internação,Amil,212.68
+2026-06-27,Internação,Bradesco Saúde,233.8
+2026-06-27,Internação,Particular,614.15
+2026-06-27,Internação,SulAmérica,854.76
+2026-06-27,Internação,Unimed,1557.13
+2026-06-27,Pronto Atendimento,Amil,450.86
+2026-06-27,Pronto Atendimento,Bradesco Saúde,228.11
+2026-06-27,Pronto Atendimento,Particular,1215.81
+2026-06-27,Pronto Atendimento,SulAmérica,154.48
+2026-06-27,Pronto Atendimento,Unimed,173.33
+2026-06-28,Ambulatório,Amil,505.17
+2026-06-28,Ambulatório,Bradesco Saúde,217.66
+2026-06-28,Ambulatório,Particular,215.08
+2026-06-28,Ambulatório,SulAmérica,782.01
+2026-06-28,Ambulatório,Unimed,177.97
+2026-06-28,Emergência,Amil,106.22
+2026-06-28,Emergência,Bradesco Saúde,580.51
+2026-06-28,Emergência,Particular,882.46
+2026-06-28,Emergência,SulAmérica,141.55
+2026-06-28,Emergência,Unimed,1234.55
+2026-06-28,Internação,Bradesco Saúde,708.96
+2026-06-28,Internação,SulAmérica,177.58
+2026-06-28,Internação,Unimed,543.71
+2026-06-28,Pronto Atendimento,Amil,215.84
+2026-06-28,Pronto Atendimento,Bradesco Saúde,80.82
+2026-06-28,Pronto Atendimento,Particular,935.29
+2026-06-28,Pronto Atendimento,SulAmérica,473.46
+2026-06-28,Pronto Atendimento,Unimed,1673.99
+2026-06-29,Ambulatório,Bradesco Saúde,207.68
+2026-06-29,Ambulatório,SulAmérica,243.23
+2026-06-29,Ambulatório,Unimed,130.81
+2026-06-29,Emergência,Amil,375.53
+2026-06-29,Emergência,Bradesco Saúde,356.49
+2026-06-29,Emergência,Unimed,1357.01
+2026-06-29,Internação,Bradesco Saúde,337.95
+2026-06-29,Internação,Unimed,765.43
+2026-06-29,Pronto Atendimento,Amil,416.38
+2026-06-29,Pronto Atendimento,Bradesco Saúde,787.45
+2026-06-29,Pronto Atendimento,Particular,344.94
+2026-06-29,Pronto Atendimento,SulAmérica,888.26
+2026-06-29,Pronto Atendimento,Unimed,569.21
+2026-06-30,Ambulatório,Particular,152.04
+2026-06-30,Ambulatório,SulAmérica,201.6
+2026-06-30,Ambulatório,Unimed,178.24
+2026-06-30,Emergência,Amil,526.19
+2026-06-30,Emergência,Bradesco Saúde,154.94
+2026-06-30,Emergência,Particular,628.28
+2026-06-30,Emergência,SulAmérica,888.0
+2026-06-30,Emergência,Unimed,493.25
+2026-06-30,Internação,Amil,243.48
+2026-06-30,Internação,Bradesco Saúde,1163.56
+2026-06-30,Internação,SulAmérica,198.5
+2026-06-30,Internação,Unimed,306.09
+2026-06-30,Pronto Atendimento,Amil,540.68
+2026-06-30,Pronto Atendimento,Bradesco Saúde,167.55
+2026-06-30,Pronto Atendimento,Particular,281.05
+2026-06-30,Pronto Atendimento,SulAmérica,460.52
+2026-06-30,Pronto Atendimento,Unimed,145.28

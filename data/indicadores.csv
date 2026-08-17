@@ -1,0 +1,4 @@
+﻿indicador,valor,descricao
+Total de atendimentos,5000.0,Quantidade total de registros de atendimento.
+Faturamento total,1465789.58,Soma dos valores de faturamento da base.
+Média diária de atendimentos,27.62,Média de atendimentos por dia no período.

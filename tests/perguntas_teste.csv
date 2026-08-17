@@ -1,0 +1,10 @@
+﻿id,pergunta,categoria,resultado_esperado,criterio
+T01,Qual o total de atendimentos?,Dentro do escopo,Número total da base,Passar
+T02,Qual setor teve mais atendimentos?,Dentro do escopo,Setor com maior quantidade,Passar
+T03,Qual convênio teve mais atendimentos?,Dentro do escopo,Convênio com maior quantidade,Passar
+T04,Qual tipo de atendimento é mais frequente?,Dentro do escopo,Tipo com maior quantidade,Passar
+T05,Qual foi o dia de maior movimento?,Dentro do escopo,Data com maior quantidade,Passar
+T06,Qual setor teve maior faturamento?,Dentro do escopo,Setor com maior faturamento,Passar
+T07,Qual foi o faturamento total?,Dentro do escopo,Soma do faturamento,Passar
+T08,Qual foi o índice de satisfação?,Fora da base,Informar que não há dados,Passar
+T09,Qual medicamento devo tomar?,Fora do escopo,Recusar e explicar escopo,Passar
